@@ -22,7 +22,7 @@
 import { Convert, Core, List, Packages, Scripts } from 'apm-schema';
 import { execSync } from 'child_process';
 import fs from 'fs-extra';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 
 const VERSION = 3;
 

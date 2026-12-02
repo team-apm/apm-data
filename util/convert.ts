@@ -1,6 +1,6 @@
 import { Convert, Core, List, Packages, Scripts } from 'apm-schema';
 import fs from 'fs-extra';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 
 function core(): void {
   const coreJson = fs.readJsonSync('v3/core.json', 'utf-8') as Core;

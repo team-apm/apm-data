@@ -31,6 +31,10 @@ updates:
       # matches, so keep this first; the named groups below then only receive majors.
       minor-and-patch:
         update-types: ['minor', 'patch']
+      # The repository-level "grouped security updates" setting skips ecosystems with groups.
+      security:
+        applies-to: security-updates
+        update-types: ['minor', 'patch']
       eslint:
         patterns:
           - '@eslint/*'

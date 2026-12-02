@@ -19,5 +19,4 @@ releases:
       archive: sha384-28D0gzc8vc34dmipLWWl4GJTKeSqxwObOSxq2YqDN50iVBgnZT6FRLLdz7CLSsA2
       file:
         - target: script/tim/グリッドワイプ.anm
-          hash: >-
-            sha384-KnMP/ozVGyiizRcUGBa/HsDa8HcNV8eiB7rl/Vy9EYM2Hy5dKOiDzctNeob98jQa
+          hash: sha384-KnMP/ozVGyiizRcUGBa/HsDa8HcNV8eiB7rl/Vy9EYM2Hy5dKOiDzctNeob98jQa

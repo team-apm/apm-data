@@ -1,8 +1,7 @@
 id: karoterra/MarkdownEX
 name: AviUtl MarkdownEX
 overview: aviutl_browserを利用してMarkdownを表示する
-description: >-
-  aviutl_browserを使ってAviUtlでMarkdownを表示するスクリプト。aviutl_browser同梱のMarkdown.anmを元に機能拡張を行ったものです。
+description: aviutl_browserを使ってAviUtlでMarkdownを表示するスクリプト。aviutl_browser同梱のMarkdown.anmを元に機能拡張を行ったものです。
 developer: karoterra
 dependencies:
   - oov/aviutlBrowser
@@ -29,11 +28,8 @@ releases:
       archive: sha384-XB94igkLIBojr70+WotxZr626j9o1jgDLDa4Lz5qmYfa6J8EDXjhYiAKQ/+XkFIE
       file:
         - target: script/browser/MarkdownEX.anm
-          hash: >-
-            sha384-SNyciswKxUkYhfrruMRMwR4dj/yIuTgwilLZAY4HxtKaeV1Bl9fKO4orufuifmWp
+          hash: sha384-SNyciswKxUkYhfrruMRMwR4dj/yIuTgwilLZAY4HxtKaeV1Bl9fKO4orufuifmWp
         - target: script/browser/MarkdownEX.exa
-          hash: >-
-            sha384-CvG1pLTqPlD1kH4rauPpDnNzPFCLFJJooa/GMx+z628USeoW4JtMNHub6OeZ8xFe
+          hash: sha384-CvG1pLTqPlD1kH4rauPpDnNzPFCLFJJooa/GMx+z628USeoW4JtMNHub6OeZ8xFe
         - target: script/browser/MarkdownEX.obj
-          hash: >-
-            sha384-iaSbAz0039EpK759RBhmF22mOmtvvNIOVJFtfPlWXtD1hUyane+NuKlr4ouc3SOX
+          hash: sha384-iaSbAz0039EpK759RBhmF22mOmtvvNIOVJFtfPlWXtD1hUyane+NuKlr4ouc3SOX

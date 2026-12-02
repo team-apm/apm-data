@@ -18,5 +18,4 @@ releases:
       archive: sha384-FZyq56Az3YvFZAYy+9/5rsxNwmta+VaKTsKI/9MvY9uss+a/n6BJqhoWot/8xrBi
       file:
         - target: script/tim/もじゃもじゃT.obj
-          hash: >-
-            sha384-Sqed1HScrycq0hAc8P3U7YKhkb4KyuH/kBlXzsv4GPVaeQiA568OxkHEoMLPYotN
+          hash: sha384-Sqed1HScrycq0hAc8P3U7YKhkb4KyuH/kBlXzsv4GPVaeQiA568OxkHEoMLPYotN

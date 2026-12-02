@@ -18,5 +18,4 @@ releases:
       archive: sha384-RTyK2tUaV8E+IsEExxpBhSFGeW59t1SY4n3S1qWJknwT1aIbswinqP/sw9nGgE2E
       file:
         - target: script/tim/ぐにゃ枠T.obj
-          hash: >-
-            sha384-e969ePCV3wsrLsVF8rFeWxhORsQlK55tAldO1Nz2g3jVXvqoB8OiCCnmWymqsKdx
+          hash: sha384-e969ePCV3wsrLsVF8rFeWxhORsQlK55tAldO1Nz2g3jVXvqoB8OiCCnmWymqsKdx

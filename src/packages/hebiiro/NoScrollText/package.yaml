@@ -18,5 +18,4 @@ releases:
       archive: sha384-zV5eiglC/ffGP2ruyh0DnoFh1PO4Y1RkqAdgKO0701ROkKkIC9hQnIGeTiBt/jCf
       file:
         - target: plugins/NoScrollText.auf
-          hash: >-
-            sha384-83xWutRX5sFhowxJDQzEs9MNGhwWRyueA9tfgDCFaaQlWJ1WHBhuwKAiKFLtCiY3
+          hash: sha384-83xWutRX5sFhowxJDQzEs9MNGhwWRyueA9tfgDCFaaQlWJ1WHBhuwKAiKFLtCiY3

@@ -15,5 +15,4 @@ releases:
       archive: sha384-TxZeO9M7Z6FvTHyfIgNFsGM2FM0QBlmbqKonXQqH/NXjZHccFHYv6yA3e4Upp8cl
       file:
         - target: script/jigno/001_Tap-Untap_02.anm
-          hash: >-
-            sha384-p6JKSCsTho1BWZw1eUU6tGZE16skH/vbI72Ge+7IbTLJqtVPYqyzAdFclYHS4THA
+          hash: sha384-p6JKSCsTho1BWZw1eUU6tGZE16skH/vbI72Ge+7IbTLJqtVPYqyzAdFclYHS4THA

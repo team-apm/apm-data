@@ -22,8 +22,6 @@ releases:
       archive: sha384-4EBjhFfCKNUnMWQ+fE12DFxkiCnXQPl3SxPfPwFLoqd3iEhAV/Y6JeRBWavmaWEp
       file:
         - target: script/tim/T_Filter_Module.dll
-          hash: >-
-            sha384-bpWS8b1rmTt2BmS63qAoXN9rcJTlrrGeQveDq3gyAdgbWsnfaGhqnfwY14B9ne8l
+          hash: sha384-bpWS8b1rmTt2BmS63qAoXN9rcJTlrrGeQveDq3gyAdgbWsnfaGhqnfwY14B9ne8l
         - target: script/tim/@T_Filter_Module.anm
-          hash: >-
-            sha384-3EVpMo6ncJBCRCcbarfa08KMnejblGgPw5IxUigqixy2MPYDrspmsfKLPlGiow73
+          hash: sha384-3EVpMo6ncJBCRCcbarfa08KMnejblGgPw5IxUigqixy2MPYDrspmsfKLPlGiow73

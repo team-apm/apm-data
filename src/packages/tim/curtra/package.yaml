@@ -19,5 +19,4 @@ releases:
       archive: sha384-UJK0Ld6z8OBpLOWWEvmtxWdwZ7XldPr11prbluv9VCrTrJuoKCl293iuCnwuyB6r
       file:
         - target: script/tim/曲面変形.anm
-          hash: >-
-            sha384-Op8md0rRrsfp4TfYtPHOn2+k2iFZ058QQXgf/rD85w+oyobMx7T+i5j8P26fvzLN
+          hash: sha384-Op8md0rRrsfp4TfYtPHOn2+k2iFZ058QQXgf/rD85w+oyobMx7T+i5j8P26fvzLN

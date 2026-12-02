@@ -17,5 +17,4 @@ releases:
       archive: sha384-HGTdLfgkvBr/xNMT8cjIESpOGeCl+81HLnyNMWgC+tLJjpMNaH6ey/rkKK1mZAQn
       file:
         - target: script/tim/バーコードT.obj
-          hash: >-
-            sha384-Z2bc27to8F3H1u97gUj5tOycVSNz3t+B7dCeEXLeBWbZe+FBb35oWTsRDjtzkj2e
+          hash: sha384-Z2bc27to8F3H1u97gUj5tOycVSNz3t+B7dCeEXLeBWbZe+FBb35oWTsRDjtzkj2e

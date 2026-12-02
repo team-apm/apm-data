@@ -17,5 +17,4 @@ releases:
       archive: sha384-2WtoYffhVZIE+EZufzS5q9z+f9DcShkpby0iEnQByYp52WxtG9nHQi/ocOrjzNcM
       file:
         - target: script/tim/@ストロークT.anm
-          hash: >-
-            sha384-rtwyVXeNMcMst1NgLFBDbrI+1Un/UrojN09s2UlKaIyb7oakAskLGd4BCnZip+Jt
+          hash: sha384-rtwyVXeNMcMst1NgLFBDbrI+1Un/UrojN09s2UlKaIyb7oakAskLGd4BCnZip+Jt

@@ -18,5 +18,4 @@ releases:
       archive: sha384-JzmL6cFQfvr8XuroLzyJ5rPCdMpzP9Bo7GVWVOGdMIXFOWM3GjuNASrw0cWQWUD6
       file:
         - target: script/tim/@集中線T.obj
-          hash: >-
-            sha384-Yhho70UWsaznisHhPaxurHCXstq3X+1lh34l0MI7jak4GzRwxKVy6C21+0c4IFQv
+          hash: sha384-Yhho70UWsaznisHhPaxurHCXstq3X+1lh34l0MI7jak4GzRwxKVy6C21+0c4IFQv

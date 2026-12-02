@@ -28,14 +28,10 @@ releases:
       archive: sha384-blKbycwTvqXK5MLvFvqqS4nVAFyJ93b9lYn4GTrsb4vX76EpikOavLzxllI+MRGF
       file:
         - target: script/hksy/@hksy.anm
-          hash: >-
-            sha384-MvEBUjxMsf8ibSZW4zCr9kL7SjZ5FMFRGspOMbcJujv6awb1QB9BqA/MHTZH4XAc
+          hash: sha384-MvEBUjxMsf8ibSZW4zCr9kL7SjZ5FMFRGspOMbcJujv6awb1QB9BqA/MHTZH4XAc
         - target: script/hksy/@hksy.obj
-          hash: >-
-            sha384-IDpoGnBilLb5Li9/Im2aDR35WAktiD6SYxnroSBWul7Z4LFqlylcXIg4VQndcXTD
+          hash: sha384-IDpoGnBilLb5Li9/Im2aDR35WAktiD6SYxnroSBWul7Z4LFqlylcXIg4VQndcXTD
         - target: script/hksy/@hksy.scn
-          hash: >-
-            sha384-FZEJmXiZrTxyeX6K64Kj0WxrPvnz04Ncr5/udAgteaFQHalOhkLCbjmY3P2eCgzS
+          hash: sha384-FZEJmXiZrTxyeX6K64Kj0WxrPvnz04Ncr5/udAgteaFQHalOhkLCbjmY3P2eCgzS
         - target: script/hksy/QED「495年の波紋」.anm
-          hash: >-
-            sha384-CBGB8YHMHTjw6FSzqf6effLu5gMwrGS5+Cb8aCwG6Uu0MAdvvzbjdnUmS3ZnW3Dk
+          hash: sha384-CBGB8YHMHTjw6FSzqf6effLu5gMwrGS5+Cb8aCwG6Uu0MAdvvzbjdnUmS3ZnW3Dk

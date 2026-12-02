@@ -18,5 +18,4 @@ releases:
     integrity:
       file:
         - target: plugins/relative_path.auf
-          hash: >-
-            sha384-TcmsW8q1/2EHtKQQnd6+0kVUYIyCuXxkQdvc+0ac9g2jP7IMOKnQXS9vBW4y6Etu
+          hash: sha384-TcmsW8q1/2EHtKQQnd6+0kVUYIyCuXxkQdvc+0ac9g2jP7IMOKnQXS9vBW4y6Etu

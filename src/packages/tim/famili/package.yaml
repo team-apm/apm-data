@@ -22,8 +22,6 @@ releases:
       archive: sha384-IK9cOYJDekvENBYxdEi/vKQw4y77SVNxxO/Gnj8UswboPUBK+ueMcYcVLMoKnHJl
       file:
         - target: script/tim/T_Familiar_Module.dll
-          hash: >-
-            sha384-khH/WzLAIiq4OYoIznBzdfS1Amdd3Um92JBu8cO6ztJUEKHZIyQkDMacuxXLJphZ
+          hash: sha384-khH/WzLAIiq4OYoIznBzdfS1Amdd3Um92JBu8cO6ztJUEKHZIyQkDMacuxXLJphZ
         - target: script/tim/@カメレオン効果.anm
-          hash: >-
-            sha384-NeVLRPEPIdN/07gZQpCBfgVaTK/RV5ltEMt5AoWCtkM6RA2yiYOwny2jCNcgMwAY
+          hash: sha384-NeVLRPEPIdN/07gZQpCBfgVaTK/RV5ltEMt5AoWCtkM6RA2yiYOwny2jCNcgMwAY

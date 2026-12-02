@@ -22,8 +22,6 @@ releases:
       archive: sha384-nlxapeb+tb5RvFv4zrW4y8CVNgULZjZ4lKdCCk06AQbkK1xscfOkbVcxzbnStMoU
       file:
         - target: script/tim/T_LineExtra_Module.dll
-          hash: >-
-            sha384-u7MVIPL3l9I3pfuqLZYusoPsUbiMy/0ur6qKZhc7PFsMe4k8CwlPQ7EZQXynYR1v
+          hash: sha384-u7MVIPL3l9I3pfuqLZYusoPsUbiMy/0ur6qKZhc7PFsMe4k8CwlPQ7EZQXynYR1v
         - target: script/tim/ライン抽出T.anm
-          hash: >-
-            sha384-gE383v2nk9vxoNjrYQGPl6AXYEUMfkAoWmi3hrfG3DdmtWXdua7e6NGeaSVMymsg
+          hash: sha384-gE383v2nk9vxoNjrYQGPl6AXYEUMfkAoWmi3hrfG3DdmtWXdua7e6NGeaSVMymsg

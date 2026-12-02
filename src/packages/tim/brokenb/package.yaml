@@ -17,5 +17,4 @@ releases:
       archive: sha384-sQzhrGpujiMCeLf8oYGrNSyVQ2fPgpB3kuvruc8KKipr62wBAOchfB0qYhS6Z8YL
       file:
         - target: script/tim/砕け散る球.anm
-          hash: >-
-            sha384-7NMRMXlWsOfBiuQQBepxx2XS/48D5dfcAzRMuWwuQXIp96mTLPC7bLAUPF59kVP6
+          hash: sha384-7NMRMXlWsOfBiuQQBepxx2XS/48D5dfcAzRMuWwuQXIp96mTLPC7bLAUPF59kVP6

@@ -18,5 +18,4 @@ releases:
       archive: sha384-soXtIGntr1QO/jvsrUcIvPvv6YjrfI45qS1tRF7nlv0B5t8HcyMPS1/jK8xBa2OD
       file:
         - target: script/shummg/shu_game.lua
-          hash: >-
-            sha384-qFXsL73G/vC9lo4sUqqtkqqIG/TP8ZGcKrbCylto/YJeWw1BibUPkS4tnNQZ/6vC
+          hash: sha384-qFXsL73G/vC9lo4sUqqtkqqIG/TP8ZGcKrbCylto/YJeWw1BibUPkS4tnNQZ/6vC

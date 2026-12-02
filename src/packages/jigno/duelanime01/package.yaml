@@ -15,5 +15,4 @@ releases:
       archive: sha384-GpIUGjXjm0ItLiq84j7aBKs7yRygI0Yovky0NnHq+EvjrZ6YMUIdr9DSAd5IQY3U
       file:
         - target: script/jigno/架空デュエル_01.anm
-          hash: >-
-            sha384-GpIUGjXjm0ItLiq84j7aBKs7yRygI0Yovky0NnHq+EvjrZ6YMUIdr9DSAd5IQY3U
+          hash: sha384-GpIUGjXjm0ItLiq84j7aBKs7yRygI0Yovky0NnHq+EvjrZ6YMUIdr9DSAd5IQY3U

@@ -22,8 +22,6 @@ releases:
       archive: sha384-mcJpga5zaSPk/85UpC+oCEJMyGFBO42c3nSOqggd4uXYor/5rpDvCZyNAF0m2Nlz
       file:
         - target: script/tim/虹色グラデーション.anm
-          hash: >-
-            sha384-7xA6u7qetCFxM+RVLliyhvfMIAmNedWk6NhU1/E+v79GOLGp7uWdLziPMWAw3ynL
+          hash: sha384-7xA6u7qetCFxM+RVLliyhvfMIAmNedWk6NhU1/E+v79GOLGp7uWdLziPMWAw3ynL
         - target: script/tim/T_R_gradation.dll
-          hash: >-
-            sha384-4aZ6Rh3Dtaoa4mjtdB5MND8cLLDkFw1+76wiTBobUSdt0mG2DrO/knW0uV4cV044
+          hash: sha384-4aZ6Rh3Dtaoa4mjtdB5MND8cLLDkFw1+76wiTBobUSdt0mG2DrO/knW0uV4cV044

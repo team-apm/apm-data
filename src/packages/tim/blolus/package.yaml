@@ -18,5 +18,4 @@ releases:
       archive: sha384-9CM/7kVfoq2UovjNRtkvSx5S9s3f9783Bgct0eugUigTMtUYizQw36hqy6Q8TLB8
       file:
         - target: script/tim/ブロックラスターT.anm
-          hash: >-
-            sha384-D0afPaWThOP+fzaExhrgMEUg5uoDX7PkQzBD2l/XH5aOsLrHU95H24w6udGaA4By
+          hash: sha384-D0afPaWThOP+fzaExhrgMEUg5uoDX7PkQzBD2l/XH5aOsLrHU95H24w6udGaA4By

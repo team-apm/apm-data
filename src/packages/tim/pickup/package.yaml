@@ -17,5 +17,4 @@ releases:
       archive: sha384-qUqB45egllYBESjYMb0kbP6BVFg1SA3alsdr/4UirRtUKNSwoVYUP7QGKjoJK+Yq
       file:
         - target: script/tim/つまむ.anm
-          hash: >-
-            sha384-Z+WgxjoLHkZ63S6szf6lXGomNx6inbnIT9AszyPaXYmfatS7r65wrqLtQAB8EM4B
+          hash: sha384-Z+WgxjoLHkZ63S6szf6lXGomNx6inbnIT9AszyPaXYmfatS7r65wrqLtQAB8EM4B

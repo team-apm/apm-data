@@ -22,5 +22,4 @@ releases:
     integrity:
       file:
         - target: plugins/auls_plugins_by_rikky.auf
-          hash: >-
-            sha384-lIgdU3YYovmPXDcLzYeR3gob5Rfc5U3NRq/cHbLILHhAXYy5Nb64pQy/6w9AaNE6
+          hash: sha384-lIgdU3YYovmPXDcLzYeR3gob5Rfc5U3NRq/cHbLILHhAXYy5Nb64pQy/6w9AaNE6

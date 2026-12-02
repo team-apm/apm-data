@@ -17,5 +17,4 @@ releases:
       archive: sha384-ODD+krB3h2iGlCqquaf7OKJoCxjJy1kcUHpsaDUo05V3LuDZ3u1fRSA5r8fSC4V1
       file:
         - target: script/tim/色付きエッジ抽出.anm
-          hash: >-
-            sha384-Tmf2IV7g9QjBovpibZVGXP0jhrn82G7GmsWN3dUoFcNZ63rbSIYyYTx87oFJZQ27
+          hash: sha384-Tmf2IV7g9QjBovpibZVGXP0jhrn82G7GmsWN3dUoFcNZ63rbSIYyYTx87oFJZQ27

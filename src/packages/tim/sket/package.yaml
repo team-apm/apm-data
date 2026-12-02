@@ -23,8 +23,6 @@ releases:
       archive: sha384-yyA8hI2riZx697PDjNbwg8jaTDYq2Ip4cv3gGn8jFl7zXIFuTo9sM0r6ZPKrB3Jb
       file:
         - target: script/tim/点描T.anm
-          hash: >-
-            sha384-BwAqzG3rL/7b1kfJ131tYg6D7u1Jlo01bxlNHM9NV22b4bp/6IFr6fGw/7gD9hkm
+          hash: sha384-BwAqzG3rL/7b1kfJ131tYg6D7u1Jlo01bxlNHM9NV22b4bp/6IFr6fGw/7gD9hkm
         - target: script/tim/T_Sketch_Module.dll
-          hash: >-
-            sha384-UhxdcaE9PMrLVjJxWlm5pRpfLUMBCXHzYyaeO/fepImN1T3gfEargPD3r4e3iV2T
+          hash: sha384-UhxdcaE9PMrLVjJxWlm5pRpfLUMBCXHzYyaeO/fepImN1T3gfEargPD3r4e3iV2T

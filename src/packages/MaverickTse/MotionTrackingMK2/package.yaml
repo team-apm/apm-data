@@ -5,8 +5,7 @@ description: 動画中の物体の動きに追従するモーショントラッ�
 developer: Maverick Tse
 pageURL: https://aviutl.info/motiontracking/
 downloadURLs:
-  - >-
-    https://onedrive.live.com/?authkey=%21ABNo3i9YR5_dnT8&id=26840CDF9818EB8E%21434&cid=26840CDF9818EB8E
+  - https://onedrive.live.com/?authkey=%21ABNo3i9YR5_dnT8&id=26840CDF9818EB8E%21434&cid=26840CDF9818EB8E
 latestVersion: 2014/11/17
 nicommons: sm24953465
 files:
@@ -21,5 +20,4 @@ releases:
     integrity:
       file:
         - target: plugins/MotionTrackingMKII.auf
-          hash: >-
-            sha384-64R4Z8zmaaQj0xNLWb90s68nlalNpAukcpNS6G8o1kkH5pKL9xuZRjmqYbWxSdtv
+          hash: sha384-64R4Z8zmaaQj0xNLWb90s68nlalNpAukcpNS6G8o1kkH5pKL9xuZRjmqYbWxSdtv

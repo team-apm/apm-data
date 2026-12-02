@@ -17,5 +17,4 @@ releases:
       archive: sha384-4trR1Ik8PntB6bHKdOJbsoQMmxWCTod709yGgFF9eP3Z/gmYfhVHiUQXhtphfad1
       file:
         - target: script/tim/オーラ放出.anm
-          hash: >-
-            sha384-MMpbtiCFyUluCIR3TobxFUKf3QbuFHDXpp5p6siSzLzeJsQ7+UQJ0TaW33jwlds4
+          hash: sha384-MMpbtiCFyUluCIR3TobxFUKf3QbuFHDXpp5p6siSzLzeJsQ7+UQJ0TaW33jwlds4

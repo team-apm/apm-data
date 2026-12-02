@@ -17,5 +17,4 @@ releases:
       archive: sha384-xbZmgeAArDSSIEDj6rySMORq9MYDWFx5ZmQ/Iu9FnsoaNUO+ZtH1NY0if5fdK5Q6
       file:
         - target: script/satsuki/@onsei.anm
-          hash: >-
-            sha384-NNfwINDAZNCAKDzXIfJAoroPNkt8X4hCS1iIXWegLQcElUYUwSFJOe80wZ16n8WK
+          hash: sha384-NNfwINDAZNCAKDzXIfJAoroPNkt8X4hCS1iIXWegLQcElUYUwSFJOe80wZ16n8WK

@@ -17,5 +17,4 @@ releases:
       archive: sha384-9iokw0xS7ZkCKSgSqkcKuq/tgJbtZ2EFb8JOamF6T3bfcHNUcNSQdfB0wDYN+nPK
       file:
         - target: script/tim/@ライトバースト.anm
-          hash: >-
-            sha384-El8XlMcx5inW++PORvRCJaNTHWStF3X9vRDabat6LhA7SbqnEYVuRSdS2x0WYPrN
+          hash: sha384-El8XlMcx5inW++PORvRCJaNTHWStF3X9vRDabat6LhA7SbqnEYVuRSdS2x0WYPrN

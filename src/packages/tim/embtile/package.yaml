@@ -17,5 +17,4 @@ releases:
       archive: sha384-yZ1H3MKbVqeeU8m63VnLes4i0d68Ygxk+xE2tz+0mC3SwkoJ5E14FPUgWO9ETcng
       file:
         - target: script/tim/エンボスタイル.anm
-          hash: >-
-            sha384-JivgbuFRGTON5StcwKYKnJTF0BPbLE4uQzCTAcmYuEkVPphTcDIcIjn1wXcpWBc4
+          hash: sha384-JivgbuFRGTON5StcwKYKnJTF0BPbLE4uQzCTAcmYuEkVPphTcDIcIjn1wXcpWBc4

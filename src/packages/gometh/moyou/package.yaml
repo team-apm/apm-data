@@ -7,8 +7,7 @@ dependencies:
   - ePi/LuaJIT
 pageURL: https://www.nicovideo.jp/watch/sm41446069
 downloadURLs:
-  - >-
-    https://drive.google.com/file/d/1gDjg7omiiDxlKTuwRFopw-ySEjIO1qgE/view?usp=sharing
+  - https://drive.google.com/file/d/1gDjg7omiiDxlKTuwRFopw-ySEjIO1qgE/view?usp=sharing
 latestVersion: 2022/12/01
 files:
   - filename: script/gometh/模様.anm
@@ -18,5 +17,4 @@ releases:
       archive: sha384-QnGz891ctJWvWoWKD58TekNMCm6LZOTHoqTQtEshmBot5Pq8Dgvnj3HtY+WipuoY
       file:
         - target: script/gometh/模様.anm
-          hash: >-
-            sha384-QnGz891ctJWvWoWKD58TekNMCm6LZOTHoqTQtEshmBot5Pq8Dgvnj3HtY+WipuoY
+          hash: sha384-QnGz891ctJWvWoWKD58TekNMCm6LZOTHoqTQtEshmBot5Pq8Dgvnj3HtY+WipuoY

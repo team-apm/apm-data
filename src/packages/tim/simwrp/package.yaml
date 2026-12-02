@@ -17,5 +17,4 @@ releases:
       archive: sha384-UXNZrtoAwbhLakavFElUOff2iBe6J0UUIIF+BoewOzOORqwdw4ilKCjOA3tVZm26
       file:
         - target: script/tim/@簡易ワープ.anm
-          hash: >-
-            sha384-hpeedWLww03dNBY5F6Tjvgnod6woTzBwvXT0IGPBAcruQ+HGMCV3wlPYVX51STmY
+          hash: sha384-hpeedWLww03dNBY5F6Tjvgnod6woTzBwvXT0IGPBAcruQ+HGMCV3wlPYVX51STmY

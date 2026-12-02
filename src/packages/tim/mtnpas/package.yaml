@@ -20,8 +20,6 @@ releases:
       archive: sha384-2xVWj6Tm95v26TxD5w2mM4P9E0qfobkoRRWNoqP36qOYrkGYHng3DkThE0KlDsPu
       file:
         - target: script/tim/@モーションパスA.anm
-          hash: >-
-            sha384-UnnGbGci85Ytq0jZPQRJupfQu1IhJcvrzSMzVCojwk+brbesKzygHH1d10NEUDiD
+          hash: sha384-UnnGbGci85Ytq0jZPQRJupfQu1IhJcvrzSMzVCojwk+brbesKzygHH1d10NEUDiD
         - target: script/tim/@モーションパスB.anm
-          hash: >-
-            sha384-rNWM+2fL8Bdt6H8+jY4uuzEPq9frdsd5M2Au6TWRxFTsArEAIbkNnkm7QXHP0jnn
+          hash: sha384-rNWM+2fL8Bdt6H8+jY4uuzEPq9frdsd5M2Au6TWRxFTsArEAIbkNnkm7QXHP0jnn

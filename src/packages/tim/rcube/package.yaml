@@ -19,5 +19,4 @@ releases:
       archive: sha384-XP7CmkwHOxjcHMKaH1YBIqWAysBfOlGljCP7Iv0CQqhUOyg/7tKtNF2NCakJeSFr
       file:
         - target: script/tim/ルービックキューブ配置V2.anm
-          hash: >-
-            sha384-6eOVbQuvm72v72eHS+3UJhVALYMtaUdWwpL5HKUnHkwHNJtoUGhmiL0CVXOeHVtZ
+          hash: sha384-6eOVbQuvm72v72eHS+3UJhVALYMtaUdWwpL5HKUnHkwHNJtoUGhmiL0CVXOeHVtZ

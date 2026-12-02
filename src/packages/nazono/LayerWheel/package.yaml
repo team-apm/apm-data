@@ -19,5 +19,4 @@ releases:
       archive: sha384-Lpe0/UfM983QH3xk+pzf8H8lX0Q5H5bRXbXYTeJVQ9kn0bEuEfZBQcobmA7lSR/K
       file:
         - target: plugins/layerwheel.auf
-          hash: >-
-            sha384-j5bHdLi9ycUPG+pZbSc4yKeBzbmfvP9hq4NWrWau9krodrMpGdBktZUN8bs/IiSm
+          hash: sha384-j5bHdLi9ycUPG+pZbSc4yKeBzbmfvP9hq4NWrWau9krodrMpGdBktZUN8bs/IiSm

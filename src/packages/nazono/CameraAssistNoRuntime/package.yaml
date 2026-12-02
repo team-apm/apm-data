@@ -22,8 +22,6 @@ releases:
       archive: sha384-7Tvy194XtCxrJFV1V+DNTazFgKIjDbO0r1jBGH+2HvhDVYZanN4DROUxRwFh8zo7
       file:
         - target: plugins/xCameraAssist.auf
-          hash: >-
-            sha384-8gKIvQAIsvptoWoyKCFBChN39MV0oRfONwwCzDre2gfeAb7gw9e8ZneKoaLJl/Xf
+          hash: sha384-8gKIvQAIsvptoWoyKCFBChN39MV0oRfONwwCzDre2gfeAb7gw9e8ZneKoaLJl/Xf
         - target: script/上方向ベクトル.cam
-          hash: >-
-            sha384-/RKqup7p1doYQTjB31kYDSUzo41vShlbU8CvYtjVNse1SonxpW5OdiAxpmtbUExq
+          hash: sha384-/RKqup7p1doYQTjB31kYDSUzo41vShlbU8CvYtjVNse1SonxpW5OdiAxpmtbUExq

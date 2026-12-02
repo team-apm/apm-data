@@ -23,8 +23,6 @@ releases:
       archive: sha384-E2R+Laq+vbPLQcUslrU5Y8Y2iVs/T7RSABSwcpgRQfSelGDT/SujQ+L9QCaG+txR
       file:
         - target: script/tim/ひび割れガラスT.anm
-          hash: >-
-            sha384-7Fh/obJQ+3RI6v7M64dlE0TuU8fBPHk3p6V2PsKM9DRdQ/4nBJug8nPjFWuhzzLe
+          hash: sha384-7Fh/obJQ+3RI6v7M64dlE0TuU8fBPHk3p6V2PsKM9DRdQ/4nBJug8nPjFWuhzzLe
         - target: script/tim/T_CrackedGlass_Module.dll
-          hash: >-
-            sha384-tHjjuw8z4U3da72/7G0RJf8J2Si2y5LjkXHoA34Laj4x/i4GvS0rHrOgvxSUVaJs
+          hash: sha384-tHjjuw8z4U3da72/7G0RJf8J2Si2y5LjkXHoA34Laj4x/i4GvS0rHrOgvxSUVaJs

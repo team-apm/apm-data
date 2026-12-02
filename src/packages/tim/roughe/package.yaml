@@ -17,5 +17,4 @@ releases:
       archive: sha384-cpS1BB2HZGvdJX018IszD6UZer9g0JmMmNb9LFW6HiT7uxBgTi5IVyBb4V4v0G+S
       file:
         - target: script/tim/ラフエッジ.anm
-          hash: >-
-            sha384-HavEk02+Y7dvulbZeT4FwlC+AjO8A7PqTbBtQucUpRSF5z9k0/rKmNRHVpMvrYd6
+          hash: sha384-HavEk02+Y7dvulbZeT4FwlC+AjO8A7PqTbBtQucUpRSF5z9k0/rKmNRHVpMvrYd6

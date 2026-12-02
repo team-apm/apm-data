@@ -21,12 +21,10 @@ releases:
       archive: sha384-gQxLz2ui91Gr1cgIXvzU/2TnYs0BabzJRYPSArZcXLlWVwcZqq2BEj78VUJY03Io
       file:
         - target: plugins/tl_Item_cut.auf
-          hash: >-
-            sha384-fE5swu6SxYeBkP1u2eA0rnYI8qWEcn3CNipST7sy/v3D/IkAnyfrLsNmFkCxzv/F
+          hash: sha384-fE5swu6SxYeBkP1u2eA0rnYI8qWEcn3CNipST7sy/v3D/IkAnyfrLsNmFkCxzv/F
   - version: '5.0'
     integrity:
       archive: sha384-gQxLz2ui91Gr1cgIXvzU/2TnYs0BabzJRYPSArZcXLlWVwcZqq2BEj78VUJY03Io
       file:
         - target: plugins/tl_Item_cut.auf
-          hash: >-
-            sha384-fE5swu6SxYeBkP1u2eA0rnYI8qWEcn3CNipST7sy/v3D/IkAnyfrLsNmFkCxzv/F
+          hash: sha384-fE5swu6SxYeBkP1u2eA0rnYI8qWEcn3CNipST7sy/v3D/IkAnyfrLsNmFkCxzv/F

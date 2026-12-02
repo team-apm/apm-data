@@ -18,5 +18,4 @@ releases:
     integrity:
       file:
         - target: plugins/objectsound.auf
-          hash: >-
-            sha384-eq3wqyyVpH8aVW9k/ES4fq4BeHX42UhETX2VhNnbP/yqqViVJ00dgSu7vy+S+UIc
+          hash: sha384-eq3wqyyVpH8aVW9k/ES4fq4BeHX42UhETX2VhNnbP/yqqViVJ00dgSu7vy+S+UIc

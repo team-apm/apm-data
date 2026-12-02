@@ -20,5 +20,4 @@ releases:
       archive: sha384-UP2cjqXXg8r0a9vJl+4sIEQZAYN+MDPfGtpxsE3PpU9t6diSAF68kB/b5bEa9Cp1
       file:
         - target: script/tim/@一時保存読込.obj
-          hash: >-
-            sha384-sfGHiI170dyoL45D5f325Mj3gLqFd2Oo1ZPVzZOFRfLLpaj/HT2XLWr2L8jyWMfB
+          hash: sha384-sfGHiI170dyoL45D5f325Mj3gLqFd2Oo1ZPVzZOFRfLLpaj/HT2XLWr2L8jyWMfB

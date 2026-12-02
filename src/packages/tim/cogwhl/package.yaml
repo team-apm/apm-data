@@ -17,5 +17,4 @@ releases:
       archive: sha384-l7LA50LaNXOb15HLLxJUXLSo0pOnJENzYIWcBjEZuiuSLyROuI7q/lPQCeRrPFuW
       file:
         - target: script/tim/歯車.anm
-          hash: >-
-            sha384-+LTBIgSaC+EXYe9qnl+strAbKmC2MN7RJictNlA183kFKUOLl/992XwPvgv3CI3Q
+          hash: sha384-+LTBIgSaC+EXYe9qnl+strAbKmC2MN7RJictNlA183kFKUOLl/992XwPvgv3CI3Q

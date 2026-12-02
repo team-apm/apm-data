@@ -20,5 +20,4 @@ releases:
       archive: sha384-nV+/t3V8xZUJTcMxzD0H8+VsZaHpnOaQ2F2lbDWVA22rFVZwp/v/JLNTSHWhWJ+v
       file:
         - target: auls_confirmclose.auf
-          hash: >-
-            sha384-YrLMXhOCr4N+Ij5PttIAR9WUMAP2Bc7avWs4XnSL4fWMU0cAjsntm+p0f02uEXKA
+          hash: sha384-YrLMXhOCr4N+Ij5PttIAR9WUMAP2Bc7avWs4XnSL4fWMU0cAjsntm+p0f02uEXKA

@@ -18,11 +18,8 @@ releases:
       archive: sha384-vrZOlrotjLwSFhc59GD4AibLUI3U8tuy/BqMk/POFEerHSflQdKxVCDBq0lYBTCW
       file:
         - target: opencv_world460.dll
-          hash: >-
-            sha384-XM9nIKIhOTW/Lfoi4jEfPNmYyifym4Z3XHkHdIXD6RKtntdpl/xY4fIZ7mZOCRI8
+          hash: sha384-XM9nIKIhOTW/Lfoi4jEfPNmYyifym4Z3XHkHdIXD6RKtntdpl/xY4fIZ7mZOCRI8
         - target: script/binetsu/角縁取り.anm
-          hash: >-
-            sha384-BrArhuXInFPghUJCKAle0z/W5yrQcG0zpUQ9O2n22/s7XrO/e84NapNU6CZtE03E
+          hash: sha384-BrArhuXInFPghUJCKAle0z/W5yrQcG0zpUQ9O2n22/s7XrO/e84NapNU6CZtE03E
         - target: script/binetsu/SharpBorder.dll
-          hash: >-
-            sha384-ez90ymnBFqqIwgVCQjJzMPt7rnmsooKMXiPcMAB8SK9q5Zzah8YdpH8qmtKOLY//
+          hash: sha384-ez90ymnBFqqIwgVCQjJzMPt7rnmsooKMXiPcMAB8SK9q5Zzah8YdpH8qmtKOLY//

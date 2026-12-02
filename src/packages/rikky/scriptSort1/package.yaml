@@ -18,5 +18,4 @@ releases:
     integrity:
       file:
         - target: script_sort.auf
-          hash: >-
-            sha384-upOneFu04DzGrLWk6v7S4X+eMiQ73fRRCXpA2K9aJiHJ2rHqt1+Ve/vRQ2AS6ojx
+          hash: sha384-upOneFu04DzGrLWk6v7S4X+eMiQ73fRRCXpA2K9aJiHJ2rHqt1+Ve/vRQ2AS6ojx

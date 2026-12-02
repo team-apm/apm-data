@@ -21,8 +21,6 @@ releases:
       archive: sha384-biDdEFGaj4C8E4OU+QxVMgqlH//mek5lwsHWFWJgxyz6iHKXhkyQ1ZiUKutcw6Kh
       file:
         - target: script/rikky/立体化(R).anm
-          hash: >-
-            sha384-7TAm1DAC5QLGp9d64pC9mN4s655r3fJ2XdCjtdTyL8c7TcGOC7fC+M9656bBjAsU
+          hash: sha384-7TAm1DAC5QLGp9d64pC9mN4s655r3fJ2XdCjtdTyL8c7TcGOC7fC+M9656bBjAsU
         - target: script/rikky/dimensionize.dll
-          hash: >-
-            sha384-oDufk/QVZZGm6TcyOjUzuWMc7BiovlJZoKrI50JPZg7e2YNgfG7AErStAJQ+7bPl
+          hash: sha384-oDufk/QVZZGm6TcyOjUzuWMc7BiovlJZoKrI50JPZg7e2YNgfG7AErStAJQ+7bPl

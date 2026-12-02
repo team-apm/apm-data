@@ -18,5 +18,4 @@ releases:
     integrity:
       file:
         - target: plugins/rename_plugin.auf
-          hash: >-
-            sha384-qTblQcbdaGH50dD15umyI6Iz7AGGRs38bPeFKK3wYy5j1WjmWNFBctpvf4pZ1hpT
+          hash: sha384-qTblQcbdaGH50dD15umyI6Iz7AGGRs38bPeFKK3wYy5j1WjmWNFBctpvf4pZ1hpT

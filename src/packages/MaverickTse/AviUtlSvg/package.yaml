@@ -8,8 +8,7 @@ description: >-
 developer: Maverick Tse
 pageURL: https://www.nicovideo.jp/watch/sm23347189
 downloadURLs:
-  - >-
-    https://onedrive.live.com/?authkey=%21ABNo3i9YR5%5FdnT8&id=26840CDF9818EB8E%21349&cid=26840CDF9818EB8E
+  - https://onedrive.live.com/?authkey=%21ABNo3i9YR5%5FdnT8&id=26840CDF9818EB8E%21349&cid=26840CDF9818EB8E
 latestVersion: '1.6'
 nicommons: sm23347189
 files:
@@ -71,11 +70,8 @@ releases:
       archive: sha384-JR5E8ssS7UbhcGkU1MMmFrqQ4dKFcqCk9l0Pgh3G6ht9kNKIGU2T8upXe2Q99SKz
       file:
         - target: script/MaverickTse/@svgrender-JP.obj
-          hash: >-
-            sha384-xxpyPP5dLGrVwrMyWbL0G+xrhHD32muiyDmf26M4t0++dlxQe9QQuQz881TRQeOx
+          hash: sha384-xxpyPP5dLGrVwrMyWbL0G+xrhHD32muiyDmf26M4t0++dlxQe9QQuQz881TRQeOx
         - target: script/MaverickTse/svgrenderーJP.obj
-          hash: >-
-            sha384-Vew96ssVMtI9+epmygF/XtRlwtBFoj3jKti4QQh5vwNHerEmPNSgV5CY6vRlLapN
+          hash: sha384-Vew96ssVMtI9+epmygF/XtRlwtBFoj3jKti4QQh5vwNHerEmPNSgV5CY6vRlLapN
         - target: script/MaverickTse/svgrender.dll
-          hash: >-
-            sha384-1MtGv6v9QQXC8jhgnJaZUnoyB66SpwM1DwvVzG7oImptH1lDMbMfMTQGhyzA+Cn2
+          hash: sha384-1MtGv6v9QQXC8jhgnJaZUnoyB66SpwM1DwvVzG7oImptH1lDMbMfMTQGhyzA+Cn2

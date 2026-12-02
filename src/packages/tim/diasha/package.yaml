@@ -18,5 +18,4 @@ releases:
       archive: sha384-8Qlgb2lIWOT5gTexdrwgz7pXL75uehv26FGh+BBihJcJ1OwEzOF8QqeVsWDllTVF
       file:
         - target: script/tim/斜めブラインド(改).anm
-          hash: >-
-            sha384-N/x9EyDIlxwxUasFtmVFRfq9puzux125ZGuIX1ZVtCV4dMdk9Bwkg6/tu3Njc/mL
+          hash: sha384-N/x9EyDIlxwxUasFtmVFRfq9puzux125ZGuIX1ZVtCV4dMdk9Bwkg6/tu3Njc/mL

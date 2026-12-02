@@ -18,5 +18,4 @@ releases:
     integrity:
       file:
         - target: rikky_module.auf
-          hash: >-
-            sha384-BMz0JmZND+d73mda5UiangRaPMYJPWV9cQJBfLTUgLowP9ZZnvEOZRapd0KlNPjv
+          hash: sha384-BMz0JmZND+d73mda5UiangRaPMYJPWV9cQJBfLTUgLowP9ZZnvEOZRapd0KlNPjv

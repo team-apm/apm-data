@@ -17,5 +17,4 @@ releases:
       archive: sha384-lsLFYpCPO9d25Qrt4MmhARF+JI/WNDAohwuSPjO6qXAWewcyFUq+xloOZQovGE2k
       file:
         - target: script/tim/@モーフィング.anm
-          hash: >-
-            sha384-Qbe3WV19Qz2OdXUAff9oZtjFMfzkTytvKCaxKDU5NSkkW3B4r9l9fOBgMH2X2mPT
+          hash: sha384-Qbe3WV19Qz2OdXUAff9oZtjFMfzkTytvKCaxKDU5NSkkW3B4r9l9fOBgMH2X2mPT

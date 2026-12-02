@@ -1,5 +1,4 @@
-- url: >-
-    https://hazumurhythm.com/wev/amazon/?filter=all&search=Aodaruma&search_price=&sort=viewh&page=1
+- url: https://hazumurhythm.com/wev/amazon/?filter=all&search=Aodaruma&search_price=&sort=viewh&page=1
   developer: Aodaruma
   description: >-
     スクリプトの例: 3DObject, CameraDisplays, ClipFigures, CycleAffect, DelayBuffer,
@@ -57,8 +56,7 @@
     DisplacementMap-B.anm, GEN-VTX.zip, GetColor-V2r.zip, MultiSlicer_P.anm, OBJ
     Reader.zip, old_script_etc.zip, マルチベジェ軌道.zip, レイヤーに線を描画.anm, 音声データlink.tra,
     音声データ取得.obj, 旗.zip
-- url: >-
-    http://hazumurhythm.com/wev/amazon/?filter=editor&search=rikky&sort=viewh&page=1
+- url: http://hazumurhythm.com/wev/amazon/?filter=editor&search=rikky&sort=viewh&page=1
   developer: rikky
   description: >-
     スクリプトの例: 扇クリッピングR, パーティクル(R), 立体化(R), タイピング, パーツ分割, ティムさん風, カラーパレット,

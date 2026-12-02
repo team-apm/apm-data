@@ -18,5 +18,4 @@ releases:
       archive: sha384-vh8cpxEpmhPO14imDTDF0LNwrlBU9CLHvlm1wxEVAHnOche7o6tRwKpme73+dSiw
       file:
         - target: script/tim/はためき.anm
-          hash: >-
-            sha384-I8OytXEzmJrB2P3SiPAPaXRZiIE+2CSOLv9yY2VMTgK07ar+vrB0n69wAU/7dE+/
+          hash: sha384-I8OytXEzmJrB2P3SiPAPaXRZiIE+2CSOLv9yY2VMTgK07ar+vrB0n69wAU/7dE+/

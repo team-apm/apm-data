@@ -24,11 +24,8 @@ releases:
       archive: sha384-pmoUxyN0ho0EqxMN6eLuB18pTWee0Pmyf7gj/JC4X9AmPezO/scmn3H9SzFVKUEK
       file:
         - target: script/tim/パズルピース.obj
-          hash: >-
-            sha384-D4DdE92aUSXO0MduoblTNdWX32W4szsvd+dSUyzjdNixbuZiL9n1OdIxW+CEc/bT
+          hash: sha384-D4DdE92aUSXO0MduoblTNdWX32W4szsvd+dSUyzjdNixbuZiL9n1OdIxW+CEc/bT
         - target: script/tim/砕け散るパズル-old.lua
-          hash: >-
-            sha384-e0+HvLe4yjJ2YWl1inFUYGjQsoENm/WRAG7hEDH5ypItyfP+HTxjRPUxIxWW2ZTv
+          hash: sha384-e0+HvLe4yjJ2YWl1inFUYGjQsoENm/WRAG7hEDH5ypItyfP+HTxjRPUxIxWW2ZTv
         - target: script/tim/砕け散るパズル.anm
-          hash: >-
-            sha384-W7IviXOEHLFtVPuFs0DYUCQmbrefSB9KpjceFI5pHggc9wrYAetAAQzn96HQxBiQ
+          hash: sha384-W7IviXOEHLFtVPuFs0DYUCQmbrefSB9KpjceFI5pHggc9wrYAetAAQzn96HQxBiQ

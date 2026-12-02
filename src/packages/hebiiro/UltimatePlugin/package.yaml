@@ -28,15 +28,11 @@ releases:
     integrity:
       archive: sha384-lz85EanJbsWmpwzg3WnZdSi3RqURPr1c3VUIXrRmQ4tk58LFoks3pjzky5yAVTTG
       file:
-        - hash: >-
-            sha384-Q5GoWcXGAmFcQUe2nPKrODQ9qgHX7/GjcCrAs+ALo54Dg6Ns2YOXezkgqtV3B+b/
+        - hash: sha384-Q5GoWcXGAmFcQUe2nPKrODQ9qgHX7/GjcCrAs+ALo54Dg6Ns2YOXezkgqtV3B+b/
           target: patch.aulの設定.html_local
-        - hash: >-
-            sha384-+wk+lYuye44KLsJ8zyzJwtfvGQL1hOMmL0NwwH4ME31Z4yZacGdMaca37Ymbp0EP
+        - hash: sha384-+wk+lYuye44KLsJ8zyzJwtfvGQL1hOMmL0NwwH4ME31Z4yZacGdMaca37Ymbp0EP
           target: アルティメットプラグインの設定.html_local
-        - hash: >-
-            sha384-x/5uEnq23wbaVB0ozHnu6m7kbWyMxcgmHnhhBsoWlpks6EhlgkN/eD05j61NSZ3k
+        - hash: sha384-x/5uEnq23wbaVB0ozHnu6m7kbWyMxcgmHnhhBsoWlpks6EhlgkN/eD05j61NSZ3k
           target: ultimate.auf
-        - hash: >-
-            sha384-HO3vnD3WQZQSQQv6yHDUVXjc6xZWIzjL4LOES0VIq1LHGGiCMhUMXrIZZPhLQJin
+        - hash: sha384-HO3vnD3WQZQSQQv6yHDUVXjc6xZWIzjL4LOES0VIq1LHGGiCMhUMXrIZZPhLQJin
           target: ultimate.aul

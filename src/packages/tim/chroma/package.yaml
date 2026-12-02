@@ -17,5 +17,4 @@ releases:
       archive: sha384-D2Aa18D4ea7AtBjGDFuHfdSZzlBkWLmSq0IuwFThMqrXb/rzLO4lNs3u3TyZT3n+
       file:
         - target: script/tim/色収差.anm
-          hash: >-
-            sha384-JRUeAtU69JlkL4HJOXYrJnWLZa4nO9eC2CX7h/lSpH6wZySqtcuG/IqdY9l9rgUM
+          hash: sha384-JRUeAtU69JlkL4HJOXYrJnWLZa4nO9eC2CX7h/lSpH6wZySqtcuG/IqdY9l9rgUM

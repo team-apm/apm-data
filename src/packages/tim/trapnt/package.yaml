@@ -20,8 +20,6 @@ releases:
       archive: sha384-JRrbmJ59O6DeJ90/Bsqc0yGZXTcrlDOT9LuBwWoctuK7ve+FmIQMdQsaEHeYOr4k
       file:
         - target: script/tim/透明塗り.anm
-          hash: >-
-            sha384-ta6jdFmZi3KyQpxqjNkHW+hu7VPutZJHhWteprimt/VS4QoSOHqLW/BmfE+BDhGN
+          hash: sha384-ta6jdFmZi3KyQpxqjNkHW+hu7VPutZJHhWteprimt/VS4QoSOHqLW/BmfE+BDhGN
         - target: script/tim/T_Alpha_Module.dll
-          hash: >-
-            sha384-v9waBKk529XhOcuaDPAxe6nBhsUbn0R+aXH5rFx+uVuT3UgkD5karFmIZoxIjbgt
+          hash: sha384-v9waBKk529XhOcuaDPAxe6nBhsUbn0R+aXH5rFx+uVuT3UgkD5karFmIZoxIjbgt

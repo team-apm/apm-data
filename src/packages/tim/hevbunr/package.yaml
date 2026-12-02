@@ -18,5 +18,4 @@ releases:
       archive: sha384-BXCm7JHLUxyNmyX1TXrHWQr1NqYqpDU2gnH5m00Yp++psuSd/qz3QMa5cBEzPmif
       file:
         - target: script/tim/ヘブバン風音声波形T.obj
-          hash: >-
-            sha384-DQgAxLeA2Z3Z0vCNXC09MvU2Bw9tK34Qpubp64eB0zGSHbkN1plHy4vYo4MpG0OC
+          hash: sha384-DQgAxLeA2Z3Z0vCNXC09MvU2Bw9tK34Qpubp64eB0zGSHbkN1plHy4vYo4MpG0OC

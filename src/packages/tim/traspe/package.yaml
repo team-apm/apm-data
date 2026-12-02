@@ -20,8 +20,6 @@ releases:
       archive: sha384-IKlWzB5EUgcu1W0JwEYXrF9W7TRwsNL/DQA6Q894athjOxeOvB2fyDnuYXwG0yb4
       file:
         - target: script/tim/透明度指定.anm
-          hash: >-
-            sha384-+Rc5Uta097DyuPAVtC65SJoQOjmWkRzUmnYEcfY+FYYZjK+3WGTk/RUrlciKO+BD
+          hash: sha384-+Rc5Uta097DyuPAVtC65SJoQOjmWkRzUmnYEcfY+FYYZjK+3WGTk/RUrlciKO+BD
         - target: script/tim/T_Alpha_Module.dll
-          hash: >-
-            sha384-v9waBKk529XhOcuaDPAxe6nBhsUbn0R+aXH5rFx+uVuT3UgkD5karFmIZoxIjbgt
+          hash: sha384-v9waBKk529XhOcuaDPAxe6nBhsUbn0R+aXH5rFx+uVuT3UgkD5karFmIZoxIjbgt

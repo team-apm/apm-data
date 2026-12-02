@@ -17,5 +17,4 @@ releases:
       archive: sha384-5Naiz17q2J130gpANUNxNRYFVe7udOP61QSC3UJPTgdKE1xJaKMjicZSN3/xoz92
       file:
         - target: script/tim/直方体展開.anm
-          hash: >-
-            sha384-7MfvtpQMMK0ltw9U+YtoYKKKiO3/xMNgXoTKzdd/3wT6LQJRs5n/zRVd6ozNhz2E
+          hash: sha384-7MfvtpQMMK0ltw9U+YtoYKKKiO3/xMNgXoTKzdd/3wT6LQJRs5n/zRVd6ozNhz2E

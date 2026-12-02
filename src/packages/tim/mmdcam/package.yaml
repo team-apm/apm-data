@@ -20,8 +20,6 @@ releases:
       archive: sha384-7v38PVXGQ9rfchjqs7W8edjBtJyzd8zP3ovVcS1IYAvAzUfZFIGmd5ZEB+G8yaTN
       file:
         - target: script/tim/MMD2AviUtl.dll
-          hash: >-
-            sha384-OG4x1h7ezGfnOh/4BTD7HT+XzscRfKfn/JKnh1y8naDuKkexX2Qa2V1kQBLwgK71
+          hash: sha384-OG4x1h7ezGfnOh/4BTD7HT+XzscRfKfn/JKnh1y8naDuKkexX2Qa2V1kQBLwgK71
         - target: script/tim/MMDカメラデータ読込VMD.cam
-          hash: >-
-            sha384-WDb3Gv8WJjQSt3eswsrPZFDdOBZkF0cYm3bKcXWEFL3e5BtXIQCMGovwt37CVYff
+          hash: sha384-WDb3Gv8WJjQSt3eswsrPZFDdOBZkF0cYm3bKcXWEFL3e5BtXIQCMGovwt37CVYff

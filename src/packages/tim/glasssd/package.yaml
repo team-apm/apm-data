@@ -17,5 +17,4 @@ releases:
       archive: sha384-jpoEAygf7n9X0deaB0q2d6/qh3BnSs/CFjj8/jW/LMZRapjDDdk7DRWcVoX8MIuL
       file:
         - target: script/tim/@砕けたガラス.anm
-          hash: >-
-            sha384-9ZbGAlSvxOh0ikRdaiOzNg5neU0xu1fjy2bc5cHxTNWA4cFFhLIHFZGNPvNFpJQw
+          hash: sha384-9ZbGAlSvxOh0ikRdaiOzNg5neU0xu1fjy2bc5cHxTNWA4cFFhLIHFZGNPvNFpJQw

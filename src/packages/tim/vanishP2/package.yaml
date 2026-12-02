@@ -17,5 +17,4 @@ releases:
       archive: sha384-XNh+jMIRPhrAfpVLsInBCnr6WoL4qEqxm+nzAZhfbYAveXJiAavPaMn8mpiU8nSz
       file:
         - target: script/tim/バニシングポイント2.anm
-          hash: >-
-            sha384-kViXxvWN5hZ+I3hJdrqTE8CTLNsDjqTiBk+rF0wVj84O0abDnj79Cr4z9yRDZjym
+          hash: sha384-kViXxvWN5hZ+I3hJdrqTE8CTLNsDjqTiBk+rF0wVj84O0abDnj79Cr4z9yRDZjym

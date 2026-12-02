@@ -19,11 +19,8 @@ releases:
       archive: sha384-6h3mWXA+B8uVw6WfePzDUleCDV6yTwtziSASH0n3xByI1i/CkRbKGVxOA6ROfv1C
       file:
         - target: ease.dll
-          hash: >-
-            sha384-928LaRvK77QLMFPc5nRCxhzc/oilvmmLcLoYIQg9J6lGJINN0S8C99Jt7+RBY/0F
+          hash: sha384-928LaRvK77QLMFPc5nRCxhzc/oilvmmLcLoYIQg9J6lGJINN0S8C99Jt7+RBY/0F
         - target: script/epi/ease_common.lua
-          hash: >-
-            sha384-MLIPqtTkqNHlyz8LWFF9+IwVbdNkXiEv41NicZrIdwbrUnx43iya/PBHMRLqXazX
+          hash: sha384-MLIPqtTkqNHlyz8LWFF9+IwVbdNkXiEv41NicZrIdwbrUnx43iya/PBHMRLqXazX
         - target: script/epi/@ease.tra
-          hash: >-
-            sha384-rHpTS4Admu7jOfM0Jucs16hY30S8jZdB/Y5/s6+qdjjD0CVMl8fP9I849nmrjute
+          hash: sha384-rHpTS4Admu7jOfM0Jucs16hY30S8jZdB/Y5/s6+qdjjD0CVMl8fP9I849nmrjute

@@ -24,5 +24,4 @@ releases:
       archive: sha384-AMO3Ir5s32F2fIdJ/lXf7lWRGNN8dTXLqO+jy0CxfU3Ez+VPwrs8aPKO2z7VSvEn
       file:
         - target: script/tim/@カスタムフレア.anm
-          hash: >-
-            sha384-e4StZuX/MzCRV4nsok5iUxwcridLRq2TYKQSTTM4K9rdo8n/QltWSB1BufpzVWUv
+          hash: sha384-e4StZuX/MzCRV4nsok5iUxwcridLRq2TYKQSTTM4K9rdo8n/QltWSB1BufpzVWUv

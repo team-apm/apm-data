@@ -15,5 +15,4 @@ releases:
     integrity:
       file:
         - target: pitch.auf
-          hash: >-
-            sha384-mfCffqrKd7bnKWCSOV20BohxYJlpr3Xf0qouyA4w7upsJ3bCQVc82Lkflo9ddvvr
+          hash: sha384-mfCffqrKd7bnKWCSOV20BohxYJlpr3Xf0qouyA4w7upsJ3bCQVc82Lkflo9ddvvr

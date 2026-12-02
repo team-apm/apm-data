@@ -18,8 +18,6 @@ releases:
       archive: sha384-IokvX/F6gXx6mferQEorbBTw5sOd9cyIr9SHjKdnHnPbkAtXJcTEaXCB2tLfYlT4
       file:
         - target: script/tim/ベジエ軌道Ｔ.obj
-          hash: >-
-            sha384-qIutIfzTAe+fQ+mimXRhqDkqtM9n7syttwzoLARe87wNWe9W/ghc9MjT6ULnS0Nw
+          hash: sha384-qIutIfzTAe+fQ+mimXRhqDkqtM9n7syttwzoLARe87wNWe9W/ghc9MjT6ULnS0Nw
         - target: script/tim/ベジエ軌道Ｔ.tra
-          hash: >-
-            sha384-tt/K3P6yOErmTqrU5h0Mr04fg1Gf4b+OPkSwEoE3h/0b2ubt5j6d8KKIjIzu42RM
+          hash: sha384-tt/K3P6yOErmTqrU5h0Mr04fg1Gf4b+OPkSwEoE3h/0b2ubt5j6d8KKIjIzu42RM

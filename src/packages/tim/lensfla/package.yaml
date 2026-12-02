@@ -18,5 +18,4 @@ releases:
       archive: sha384-iJFqe6xt6LM+A4EF4NqEcXqzM9rIybpL4IzNjl2ooJ85pFveNVCaSd9ZlOpadTfP
       file:
         - target: script/tim/Lensflare.obj
-          hash: >-
-            sha384-xTVcVJqZ0BO9ViV8lwG4K8v413/4Cfj/NKFVd3zShB5xWmpdswugXg+c1FETWUeD
+          hash: sha384-xTVcVJqZ0BO9ViV8lwG4K8v413/4Cfj/NKFVd3zShB5xWmpdswugXg+c1FETWUeD

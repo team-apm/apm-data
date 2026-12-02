@@ -17,5 +17,4 @@ releases:
       archive: sha384-q/YdbhI3h30MAPTZ05eqDSIbv+FQIbva1vgkowxN8tpJISKW//DDScVKIFYXdv0j
       file:
         - target: script/tim/@輪郭追跡.anm
-          hash: >-
-            sha384-0DKNeBT8d3blyoQaUm7xeSczRqFJSoj0g3Q+9mBABvlDyCi2NF4nyEAnJqnaA3j6
+          hash: sha384-0DKNeBT8d3blyoQaUm7xeSczRqFJSoj0g3Q+9mBABvlDyCi2NF4nyEAnJqnaA3j6

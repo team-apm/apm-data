@@ -16,5 +16,4 @@ releases:
     integrity:
       file:
         - target: plugins/small_play.auf
-          hash: >-
-            sha384-JRiUwelhzxHL0iRj9En4YzkhWdyKcXOM9bUWgwi9dAM6vFImtqhP0u8R70TDLClJ
+          hash: sha384-JRiUwelhzxHL0iRj9En4YzkhWdyKcXOM9bUWgwi9dAM6vFImtqhP0u8R70TDLClJ

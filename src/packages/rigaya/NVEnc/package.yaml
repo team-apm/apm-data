@@ -6,7 +6,7 @@ developer: rigaya
 pageURL: https://github.com/rigaya/NVEnc#readme
 downloadURLs:
   - https://github.com/rigaya/NVEnc/releases/latest
-latestVersion: '9.33'
+latestVersion: '9.43'
 files:
   - filename: plugins/NVEnc.auo
     archivePath: plugins
@@ -28,6 +28,12 @@ files:
     isDirectory: true
     isUninstallOnly: true
 releases:
+  - version: '9.43'
+    integrity:
+      archive: sha384-4aYJUUoAHJKh7/Nl8zGT1/0C85MptIQHw2oOvnKzzcxBtdjhS6S0WeLLjWx5gJgJ
+      file:
+        - target: plugins/NVEnc.auo
+          hash: sha384-AOzq+RCGmqC/1lwDr2hALwIveHHDdiNdAtmkJzOWac5MxasDyw3/oVqDWsRo0En4
   - version: '9.33'
     integrity:
       archive: sha384-Lwr8Q0l7Ou43qsKswtyuU9u8HrfrmRBuIWtRAbfLOpRHeCMc6X68hZ8MhfrCyA+0

@@ -20,8 +20,6 @@ releases:
       archive: sha384-l1qN3VtRhA7UedJyKxAOKr4vcyjgQsV4SvuDBhBR66x60LNUGKW+jDRkwfymcgYl
       file:
         - target: script/tim/変色パーティクル.anm
-          hash: >-
-            sha384-hD+JtedCxBx7W2BAlZ1dbN4Mxq/e5pozGR+oUYIc6WA6n+CRTAXRXPo0vCmQtbxV
+          hash: sha384-hD+JtedCxBx7W2BAlZ1dbN4Mxq/e5pozGR+oUYIc6WA6n+CRTAXRXPo0vCmQtbxV
         - target: script/tim/放射分布.anm
-          hash: >-
-            sha384-4+5IPWi388F+peRXof5IPT3srWOF49RFy+pwScNxMvTrIRcNLGakVCCcp1roC97D
+          hash: sha384-4+5IPWi388F+peRXof5IPT3srWOF49RFy+pwScNxMvTrIRcNLGakVCCcp1roC97D

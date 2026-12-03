@@ -23,5 +23,4 @@ releases:
     integrity:
       file:
         - target: color_palette.auf
-          hash: >-
-            sha384-4Kf9CKSUv0V68LUWKA++C+2r/mcKl+ruEzUgQ2Nwkf8eZuymCTDT6/y8wW/Wu4VE
+          hash: sha384-4Kf9CKSUv0V68LUWKA++C+2r/mcKl+ruEzUgQ2Nwkf8eZuymCTDT6/y8wW/Wu4VE

@@ -18,5 +18,4 @@ releases:
     integrity:
       file:
         - target: temp_measure.auf
-          hash: >-
-            sha384-kKS3HFEnqivQx3TVpjVF2k/RaAwokPlx/BTf0xu2SsYZ+NW267+ls+6XIgvfc5dj
+          hash: sha384-kKS3HFEnqivQx3TVpjVF2k/RaAwokPlx/BTf0xu2SsYZ+NW267+ls+6XIgvfc5dj

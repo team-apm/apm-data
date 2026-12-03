@@ -22,8 +22,6 @@ releases:
       archive: sha384-4/H2icEzd/lxf2a/3M7Yi3jZNsyxmjtu0i7Gi9HkfBfhUAL+ybGSP5S+sjF8dDDd
       file:
         - target: script/tim/T_Framing_Module.dll
-          hash: >-
-            sha384-Rf8pLtpHPx6yauGv2arjWZFN9SMi+QkLToIVVz4Pg0bB3y50ZDhveMakTLkbDNuB
+          hash: sha384-Rf8pLtpHPx6yauGv2arjWZFN9SMi+QkLToIVVz4Pg0bB3y50ZDhveMakTLkbDNuB
         - target: script/tim/縁取りT.anm
-          hash: >-
-            sha384-dTVqak5QzmuI+W/LKZuT9LxmqOVmzMSipm+yD2A7oCv1p1tWShfEU4M2bPDFkIZa
+          hash: sha384-dTVqak5QzmuI+W/LKZuT9LxmqOVmzMSipm+yD2A7oCv1p1tWShfEU4M2bPDFkIZa

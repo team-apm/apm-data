@@ -17,19 +17,16 @@ releases:
       archive: sha384-PYKEx8/BCtBf5Oyau7A94M4GcRatQFkS8F+dcSi0FAIvofiLv6SlFXODHRfo25pn
       file:
         - target: plugins/SaveImage.auf
-          hash: >-
-            sha384-FT8toqKSyxz8O4nOlT72zie9wkLg3GEudiuwe0ovzFI1ZmoNgmJZtk2tpk9BvStV
+          hash: sha384-FT8toqKSyxz8O4nOlT72zie9wkLg3GEudiuwe0ovzFI1ZmoNgmJZtk2tpk9BvStV
   - version: 1.1.0
     integrity:
       archive: sha384-t3MwUro/bXRQ7+bHAafZPUZir3eY5Xfqej7W2YNfor1X8WG1I5cdW/N08oxp46R7
       file:
         - target: plugins/SaveImage.auf
-          hash: >-
-            sha384-xE6BCiPOGb36YZS+UtJEKIsEtvHa3DCZso0lEsuEvt3i5TwIZl9x0u0oBAI8p8u6
+          hash: sha384-xE6BCiPOGb36YZS+UtJEKIsEtvHa3DCZso0lEsuEvt3i5TwIZl9x0u0oBAI8p8u6
   - version: v1.1.0
     integrity:
       archive: sha384-t3MwUro/bXRQ7+bHAafZPUZir3eY5Xfqej7W2YNfor1X8WG1I5cdW/N08oxp46R7
       file:
         - target: plugins/SaveImage.auf
-          hash: >-
-            sha384-xE6BCiPOGb36YZS+UtJEKIsEtvHa3DCZso0lEsuEvt3i5TwIZl9x0u0oBAI8p8u6
+          hash: sha384-xE6BCiPOGb36YZS+UtJEKIsEtvHa3DCZso0lEsuEvt3i5TwIZl9x0u0oBAI8p8u6

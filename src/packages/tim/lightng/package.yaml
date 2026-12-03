@@ -17,5 +17,4 @@ releases:
       archive: sha384-8Dyo/eauB4+/+s97JREJ4O+hMiFhtsAu8UgEKCJQns0T9pqKvZ0u7iXZdczXPHSu
       file:
         - target: script/tim/稲妻.obj
-          hash: >-
-            sha384-wSQRAhswT4S6JaGj2vkntKgDuE4wZJIIomAi+F7i99Fmef6wTuvx3TOcUdDZcw3w
+          hash: sha384-wSQRAhswT4S6JaGj2vkntKgDuE4wZJIIomAi+F7i99Fmef6wTuvx3TOcUdDZcw3w

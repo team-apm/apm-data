@@ -19,5 +19,4 @@ releases:
       archive: sha384-lpBZGjLfnl/SonKmu7+Rebu36FYdNR++g4ii257nsfTqYfbkIlMGwY+5/rCtVOOY
       file:
         - target: plugins/script_sort_patch.auf
-          hash: >-
-            sha384-2+4BAqQBLPPo6KBC5vyFtZAJ6DWpeymp0FkuBayW1jA0YjeVMku/2S/AbACwRzPE
+          hash: sha384-2+4BAqQBLPPo6KBC5vyFtZAJ6DWpeymp0FkuBayW1jA0YjeVMku/2S/AbACwRzPE

@@ -23,8 +23,6 @@ releases:
       archive: sha384-5pqglvQcmP+yDv+98ohsXwHg+jmQ8PtN5g6QCkFhIkPVcgaXuCFgz0EeJNepFOzc
       file:
         - target: script/tim/T_RoughLine_Module.dll
-          hash: >-
-            sha384-7+TDmtIneUOoFV40gMMHQ90GrOeDZOmj/ZhXjJu2gi1TsXF43ftux8vT/4RRSbAx
+          hash: sha384-7+TDmtIneUOoFV40gMMHQ90GrOeDZOmj/ZhXjJu2gi1TsXF43ftux8vT/4RRSbAx
         - target: script/tim/ラフ画線T.anm
-          hash: >-
-            sha384-Rshyvt/1FnJeHfXntj8LJVg2UIiTVm6ICUv2T6Ao8hoUEMR6SbqxO/00d7FCmE2I
+          hash: sha384-Rshyvt/1FnJeHfXntj8LJVg2UIiTVm6ICUv2T6Ao8hoUEMR6SbqxO/00d7FCmE2I

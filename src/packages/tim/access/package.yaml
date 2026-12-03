@@ -26,14 +26,10 @@ releases:
       archive: sha384-IJa7aDwZ5qcHi54QE2LnbAYOX4DqAfE9GA50mv+ttMpR+W3oYvDl/CDnhNgVA+du
       file:
         - target: script/tim/@けいおんグッズ.obj
-          hash: >-
-            sha384-C0cp+Hhr1J6x4tsxMEzmNIoXRIyI/ObcEdMUkv9D9cydjjw8aXkRtrmxbcxzXuQ6
+          hash: sha384-C0cp+Hhr1J6x4tsxMEzmNIoXRIyI/ObcEdMUkv9D9cydjjw8aXkRtrmxbcxzXuQ6
         - target: script/tim/@サイズ修正T.anm
-          hash: >-
-            sha384-EXx5D6EXbJolAJTXQlGijaUhXKaLY0CVGVaJq2ttZM4kmbet3Ds+iPu0i5SSh+r5
+          hash: sha384-EXx5D6EXbJolAJTXQlGijaUhXKaLY0CVGVaJq2ttZM4kmbet3Ds+iPu0i5SSh+r5
         - target: script/tim/@カメラデータコピー.cam
-          hash: >-
-            sha384-STQRizGyzhJC9MspYfuZmcdAGzoPL3x8Y1vxxCdWMqo749EDPPUkFPB3jEzZL+TT
+          hash: sha384-STQRizGyzhJC9MspYfuZmcdAGzoPL3x8Y1vxxCdWMqo749EDPPUkFPB3jEzZL+TT
         - target: script/tim/ミラーT.anm
-          hash: >-
-            sha384-7pObCiNFOrsLiuXlbCkj41XoLr2jhVp1EUkcjXu5gRXj9y7u/UrM0mzgzuYh33C8
+          hash: sha384-7pObCiNFOrsLiuXlbCkj41XoLr2jhVp1EUkcjXu5gRXj9y7u/UrM0mzgzuYh33C8

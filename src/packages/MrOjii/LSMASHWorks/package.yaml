@@ -9,8 +9,7 @@ originalDeveloper: VFR-maniac
 pageURL: https://github.com/Mr-Ojii/L-SMASH-Works
 downloadURLs:
   - https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest
-directURL: >-
-  https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-2026-08-23-01-12-15/L-SMASH-Works_r1283_Mr-Ojii_Mr-Ojii.zip
+directURL: https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-2026-08-23-01-12-15/L-SMASH-Works_r1283_Mr-Ojii_Mr-Ojii.zip
 latestVersion: 最新
 isContinuous: true
 files:
@@ -34,18 +33,13 @@ releases:
     integrity:
       archive: sha384-OLxFWAyQiTdzLLLbdfqJSDdYtJooJn4cm0EzvcPqQlpGEzVEp86dyGUYwckOIK0w
       file:
-        - hash: >-
-            sha384-/l4b2GZh3Z94K2BlIuNI5UxsG1GFi0ih/o6NegMEpKsxEAmniR1RCGNMP3Xa9e71
+        - hash: sha384-/l4b2GZh3Z94K2BlIuNI5UxsG1GFi0ih/o6NegMEpKsxEAmniR1RCGNMP3Xa9e71
           target: lwcolor.auc
-        - hash: >-
-            sha384-o1+z9M4egfYxVx20XSwYVzS/2uTF8k9G5qRtWDuri12GruhHNkibvX5mVMhzUcdL
+        - hash: sha384-o1+z9M4egfYxVx20XSwYVzS/2uTF8k9G5qRtWDuri12GruhHNkibvX5mVMhzUcdL
           target: lwdumper.auf
-        - hash: >-
-            sha384-aWq7DoHxHLjVa4if+B2CUaP4Fbgvh2gssINiKsqictZtW3dyp+BetqW42BnQBkRV
+        - hash: sha384-aWq7DoHxHLjVa4if+B2CUaP4Fbgvh2gssINiKsqictZtW3dyp+BetqW42BnQBkRV
           target: lwinput.aui
-        - hash: >-
-            sha384-lUHKN12GrbNeYsAcVNsJA7tZoNkm0peqadLjmXu7UHUG/+CgAXxRSw+6wL7oeGIb
+        - hash: sha384-lUHKN12GrbNeYsAcVNsJA7tZoNkm0peqadLjmXu7UHUG/+CgAXxRSw+6wL7oeGIb
           target: lwinput64.aui
-        - hash: >-
-            sha384-n1vlT4QlNTtEvArWYxKFfE3a6SMR8zHrlhNzcHAqZrQnSsugCkDAaz2xAL0jr7Ac
+        - hash: sha384-n1vlT4QlNTtEvArWYxKFfE3a6SMR8zHrlhNzcHAqZrQnSsugCkDAaz2xAL0jr7Ac
           target: lwmuxer.auf

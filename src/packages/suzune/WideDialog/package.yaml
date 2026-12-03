@@ -16,5 +16,4 @@ releases:
     integrity:
       file:
         - target: plugins/WideDialog.auf
-          hash: >-
-            sha384-esDTZQT6MIC5ZUDz9kqohy1VAfi0XgQrOhC8Yk0KYLs04/jXZOgTtCRcPp0Eu2N6
+          hash: sha384-esDTZQT6MIC5ZUDz9kqohy1VAfi0XgQrOhC8Yk0KYLs04/jXZOgTtCRcPp0Eu2N6

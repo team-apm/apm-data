@@ -17,5 +17,4 @@ releases:
       archive: sha384-nELgZM0rkyNd/4rKhejHfHjsQpI7uj4yi+cT2HhEJFM3xrGGthTYgKP0mWR1DWu1
       file:
         - target: script/tim/錐変形.anm
-          hash: >-
-            sha384-sL4p3SwlQgh6k8tXMEMwyf56SmVD4xpKTrWFNMbc0tG0XwQ0LPJ6NmTExfbmcwjR
+          hash: sha384-sL4p3SwlQgh6k8tXMEMwyf56SmVD4xpKTrWFNMbc0tG0XwQ0LPJ6NmTExfbmcwjR

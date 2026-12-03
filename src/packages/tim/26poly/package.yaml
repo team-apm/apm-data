@@ -18,8 +18,6 @@ releases:
       archive: sha384-QoJYSnBfxjH3qbmfh+oT7zd7zUnV83EmM98shgAZ9ANI5tBFgamsxEUZv3g9Khe6
       file:
         - target: script/tim/二十六面体.obj
-          hash: >-
-            sha384-sJxgW0iwlFJ8ba/It8ffwqNgSyEOJOay+DdvAPz+d98OntCOpfjdcii1i5NhvkEU
+          hash: sha384-sJxgW0iwlFJ8ba/It8ffwqNgSyEOJOay+DdvAPz+d98OntCOpfjdcii1i5NhvkEU
         - target: script/tim/二十六面体.anm
-          hash: >-
-            sha384-xCSmNnudlCky0gKU14F6Sfwk4vQC/SMeT4ykj4uUOBtXqduuuVFjP38BcHA5MVNs
+          hash: sha384-xCSmNnudlCky0gKU14F6Sfwk4vQC/SMeT4ykj4uUOBtXqduuuVFjP38BcHA5MVNs

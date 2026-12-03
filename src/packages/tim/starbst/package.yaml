@@ -17,5 +17,4 @@ releases:
       archive: sha384-eOBiBYYo1Cnn90l1eFc1/v2dT6jmpFe2F2ZuAPP1aU0fbNNQKW6w+I6gEzFdb+zA
       file:
         - target: script/tim/スターバースト.anm
-          hash: >-
-            sha384-r2zDxy5siXqa5Kto6Jjwc3HdYxXzYrI1kZENtpjx1mTB2QHOsRBWnPBe/uEtBtT3
+          hash: sha384-r2zDxy5siXqa5Kto6Jjwc3HdYxXzYrI1kZENtpjx1mTB2QHOsRBWnPBe/uEtBtT3

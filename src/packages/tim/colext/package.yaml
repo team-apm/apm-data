@@ -17,5 +17,4 @@ releases:
       archive: sha384-ffjSIEEH59uvMb4m1WgbONLVdu8Iw6KJHpihyeoSfXdukq4kJm2nz4CcCzrWeb+s
       file:
         - target: script/tim/色抽出T.anm
-          hash: >-
-            sha384-9Xv4aH5PqtDx6QyN/u4kYqsQLA4g1qeHTVvlJ6UqM7KpsG3mLMNF289rdAlVulQ1
+          hash: sha384-9Xv4aH5PqtDx6QyN/u4kYqsQLA4g1qeHTVvlJ6UqM7KpsG3mLMNF289rdAlVulQ1

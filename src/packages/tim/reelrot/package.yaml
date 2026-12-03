@@ -17,5 +17,4 @@ releases:
       archive: sha384-xL6MJH6jB9gxiT64/ReDp/G5vf4hTrFIn274blTG6WCEmiNc9Xud6y4c0ATBfFgw
       file:
         - target: script/tim/リール回転T.anm
-          hash: >-
-            sha384-RdwOZYcSYV+WHT16Ng9j5yB8RuGDmMFqk0fllM9l95AniH9JGeJBxtWBgTEHLxVd
+          hash: sha384-RdwOZYcSYV+WHT16Ng9j5yB8RuGDmMFqk0fllM9l95AniH9JGeJBxtWBgTEHLxVd

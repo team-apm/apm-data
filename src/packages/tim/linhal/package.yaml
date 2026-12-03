@@ -18,8 +18,6 @@ releases:
       archive: sha384-XVI6hu/e7s7Q64EveXIBPMSLJecIK7a3P/RXSKXz+M5bH9lgDZosq1tWUpD0lcKN
       file:
         - target: script/tim/ハーフトーンT.anm
-          hash: >-
-            sha384-VC/SK9wXHF+03WWRXzu/INC6g7NMLVJz2/h3cbA1e0XKdGbqnYZwhE0sDDRcnMvS
+          hash: sha384-VC/SK9wXHF+03WWRXzu/INC6g7NMLVJz2/h3cbA1e0XKdGbqnYZwhE0sDDRcnMvS
         - target: script/tim/ライントーンT.anm
-          hash: >-
-            sha384-hpheoXvIZtJiym+TqgW5e9bnyj3/A+bAAoy/yohSS8O5hlksdioIjVZWOmh+1671
+          hash: sha384-hpheoXvIZtJiym+TqgW5e9bnyj3/A+bAAoy/yohSS8O5hlksdioIjVZWOmh+1671

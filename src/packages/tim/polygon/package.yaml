@@ -20,8 +20,6 @@ releases:
       archive: sha384-nu+Oh8shalnQYNSBJCT+fjtbsgWuILd5+iwUkCy3Agj1cTdKHlF9+Sbw9kt3gqpp
       file:
         - target: script/tim/Make_exo.hta
-          hash: >-
-            sha384-v24vlHNm5cXXuDN9SQAvJQdLXSC79jmMr+JTp8AhECjLqOyn/up4Bp5WmDjmQQYz
+          hash: sha384-v24vlHNm5cXXuDN9SQAvJQdLXSC79jmMr+JTp8AhECjLqOyn/up4Bp5WmDjmQQYz
         - target: script/tim/@任意多角形.obj
-          hash: >-
-            sha384-6LLS8+oGtDOMnuGlV0jmUQLlydHYP5MP2mCv0pOtwfMZOGsKO0owY+oMWWCshhKy
+          hash: sha384-6LLS8+oGtDOMnuGlV0jmUQLlydHYP5MP2mCv0pOtwfMZOGsKO0owY+oMWWCshhKy

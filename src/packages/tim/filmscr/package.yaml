@@ -17,5 +17,4 @@ releases:
       archive: sha384-XfH2cqSZX4q9dCSbMEt1MrEgfRkUkiCNF1Xnia20zNHt96H4MretpIhz8RuebmUq
       file:
         - target: script/tim/フィルム焦げ.anm
-          hash: >-
-            sha384-pJRxBqfkdIe+TpHlQf2c/K4wsAzY+tc3u9IkBp1x1inKZFJcxpUfRI8eyZU+UAhY
+          hash: sha384-pJRxBqfkdIe+TpHlQf2c/K4wsAzY+tc3u9IkBp1x1inKZFJcxpUfRI8eyZU+UAhY

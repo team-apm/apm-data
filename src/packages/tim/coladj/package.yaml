@@ -28,33 +28,24 @@ releases:
       archive: sha384-tJuVS1keQg1RMMA7EgOBvOgeeIsbHjfEYt7Pq8v7TdS34hp71n/9d82BjktxQEje
       file:
         - target: script/tim/T_Color_Module.dll
-          hash: >-
-            sha384-cRMwao0y76op485JAY34gCtAk6xxnt6iy9/p7uB8EUPUV06zUHjAc28LdVDBmwWY
+          hash: sha384-cRMwao0y76op485JAY34gCtAk6xxnt6iy9/p7uB8EUPUV06zUHjAc28LdVDBmwWY
         - target: script/tim/@T_Color_Module.anm
-          hash: >-
-            sha384-d2sqn3YzzMb/11jzUeHZJBc4Uocv3RtlBrJnp1JrVj0iTkT9mhvJvxrreZf0HVod
+          hash: sha384-d2sqn3YzzMb/11jzUeHZJBc4Uocv3RtlBrJnp1JrVj0iTkT9mhvJvxrreZf0HVod
         - target: script/tim/簡易トーンカーブ.obj
-          hash: >-
-            sha384-5bpOsx44daUKPnBPegybM5hCA177zu1kw/CEmv+Q4WzT+UwLkq7zDPeYI8NUmfq4
+          hash: sha384-5bpOsx44daUKPnBPegybM5hCA177zu1kw/CEmv+Q4WzT+UwLkq7zDPeYI8NUmfq4
         - target: script/tim/簡易ヒストグラム.obj
-          hash: >-
-            sha384-kdvlWTsJx0CvYldfLy8gRFtfP504dWdzYOXNKsWBsnS6p3zO7J8O2qV5MczOIZ8V
+          hash: sha384-kdvlWTsJx0CvYldfLy8gRFtfP504dWdzYOXNKsWBsnS6p3zO7J8O2qV5MczOIZ8V
         - target: script/tim/色相環.obj
-          hash: >-
-            sha384-nSj1COGUW7jMySA8oA6qwInBepnIyvlEPQZRjloCqGD1C0Vv5tyMsh0BPoYgQc+d
+          hash: sha384-nSj1COGUW7jMySA8oA6qwInBepnIyvlEPQZRjloCqGD1C0Vv5tyMsh0BPoYgQc+d
   - version: V5
     integrity:
       archive: sha384-s/GeG0kHLHNiLsvURtT6K7shGeZhHoHbhHSMZVvMqqYYQPYkTlig19f2Ino+pG6r
       file:
         - target: script/tim/T_Color_Module.dll
-          hash: >-
-            sha384-ZlwAz7gUSBc2sh/LuZ6F1Hp5sgNaN2ahp/fkQaaoOE59ZgeOvi2+nR9ovnsw0e9O
+          hash: sha384-ZlwAz7gUSBc2sh/LuZ6F1Hp5sgNaN2ahp/fkQaaoOE59ZgeOvi2+nR9ovnsw0e9O
         - target: script/tim/簡易トーンカーブ.obj
-          hash: >-
-            sha384-ZdWudCOy+kLOTD1SxO4Ba5HHWigYKe29fc1DrNKx2IBg/zUIDZlqDa66vbL9ZoWa
+          hash: sha384-ZdWudCOy+kLOTD1SxO4Ba5HHWigYKe29fc1DrNKx2IBg/zUIDZlqDa66vbL9ZoWa
         - target: script/tim/@T_Color_Module.anm
-          hash: >-
-            sha384-MO6wPcor/yh3WXX0YBXNmm/AbTgIHuJIMOM6LULr6xKQjPUSTnZICZRHMY9YCTNv
+          hash: sha384-MO6wPcor/yh3WXX0YBXNmm/AbTgIHuJIMOM6LULr6xKQjPUSTnZICZRHMY9YCTNv
         - target: script/tim/色相環.obj
-          hash: >-
-            sha384-2h8yAv6zdaktRVfYCEYO0JkTPYSRZm95fhZv9Zid37r4E/7pyneaNvHmixAllSsX
+          hash: sha384-2h8yAv6zdaktRVfYCEYO0JkTPYSRZm95fhZv9Zid37r4E/7pyneaNvHmixAllSsX

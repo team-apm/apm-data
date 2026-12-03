@@ -19,5 +19,4 @@ releases:
       archive: sha384-zDGLNd/uM7vC3gy50u/EsDDA0vm7BuoybHZPVIBtfPKHJSVehGkTIwmZljARD8j3
       file:
         - target: script/tim/な～さりい☆らいむ風TA.anm
-          hash: >-
-            sha384-d9lpnulOz/4o3xXg7EBy8Y+H0z+ODzgb1G4J/IVBRK/LTpljcF8ycX1tm/ERpt5B
+          hash: sha384-d9lpnulOz/4o3xXg7EBy8Y+H0z+ODzgb1G4J/IVBRK/LTpljcF8ycX1tm/ERpt5B

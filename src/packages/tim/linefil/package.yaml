@@ -22,8 +22,6 @@ releases:
       archive: sha384-1PrXrufRVlUhvzKDpWnk7sCIM7w71Gs6jpmZY1U7m5zbgtSGX7q6rvpgxh/Ln5yq
       file:
         - target: script/tim/@ジグザグ塗りT.anm
-          hash: >-
-            sha384-gCJ6lYkoi+4I3G2JUBScJB5z+AprQpPgsKmSaKpm7grZM2VHrWKb5DLz7tGiMBge
+          hash: sha384-gCJ6lYkoi+4I3G2JUBScJB5z+AprQpPgsKmSaKpm7grZM2VHrWKb5DLz7tGiMBge
         - target: script/tim/T_LineFill_Module.dll
-          hash: >-
-            sha384-/scZuVC5D9dfsK2nQXUydjVX/nceHZ70Sxi7rm56VpjObUHDMAxbaBOFVDyI0jwr
+          hash: sha384-/scZuVC5D9dfsK2nQXUydjVX/nceHZ70Sxi7rm56VpjObUHDMAxbaBOFVDyI0jwr

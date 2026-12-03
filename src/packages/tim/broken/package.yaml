@@ -17,5 +17,4 @@ releases:
       archive: sha384-mFJTJL9WhKGBBLy5eoTNkMluM1ciltqvDkQ47QeewIxiwIKPGFIT/HY0yn7lnvGB
       file:
         - target: script/tim/砕け散るT.anm
-          hash: >-
-            sha384-sccwhwxz6Xu6Hh7GOw5HuOCa/UAZ/+hYIdttZWiztY1EwQ+CaNB2jHvXc8ueJGL9
+          hash: sha384-sccwhwxz6Xu6Hh7GOw5HuOCa/UAZ/+hYIdttZWiztY1EwQ+CaNB2jHvXc8ueJGL9

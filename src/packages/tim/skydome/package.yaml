@@ -19,5 +19,4 @@ releases:
       archive: sha384-0O4WAFNdzEBmXAQnaZCaCz8BA7bmzxUDVOFzPzcEpsdJz/PoE/dmgtE0kDJbbpbI
       file:
         - target: script/tim/@スカイドーム.anm
-          hash: >-
-            sha384-DbNGN4oaaO5pbk/89nCY4X3PK1xgO36LX9+eyb6aJ3PSTv51MeBAwNr2fmY0diax
+          hash: sha384-DbNGN4oaaO5pbk/89nCY4X3PK1xgO36LX9+eyb6aJ3PSTv51MeBAwNr2fmY0diax

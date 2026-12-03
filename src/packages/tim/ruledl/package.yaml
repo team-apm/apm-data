@@ -18,5 +18,4 @@ releases:
       archive: sha384-gKfyq4x3YFpr3BEvo4QdI4OSV9jVrw2TXsdztQH8mrBAUu/Qmlkjknv6KYuWCXFm
       file:
         - target: script/tim/@罫線T.anm
-          hash: >-
-            sha384-H/YOXI8UROI22GZKL7jqvyy+nlh6+rJQOrrS78FidjnBtaB/FHBBL1DSeHqfJm3x
+          hash: sha384-H/YOXI8UROI22GZKL7jqvyy+nlh6+rJQOrrS78FidjnBtaB/FHBBL1DSeHqfJm3x

@@ -17,5 +17,4 @@ releases:
       archive: sha384-VMwnNzDguYIefiRDh0yASY5iQ0u8E4W8/InmepnsenBWLrj1ARuIYpcc9DBC8XPf
       file:
         - target: prima.aui
-          hash: >-
-            sha384-L2Dj2rkqxv2UMIvnhlSx33szBGK566GVGOSFCd7Bnob9HyNaLZkt2Pf1a815IkaB
+          hash: sha384-L2Dj2rkqxv2UMIvnhlSx33szBGK566GVGOSFCd7Bnob9HyNaLZkt2Pf1a815IkaB

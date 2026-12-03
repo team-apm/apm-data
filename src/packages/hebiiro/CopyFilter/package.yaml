@@ -25,5 +25,4 @@ releases:
       archive: sha384-pJuowsDeK9skGOvv+4YmgVmYgDlDEk6fQhGybbbCXg0LX05eFqXqorioPRkcJt7Q
       file:
         - target: plugins/CopyFilter.auf
-          hash: >-
-            sha384-yFW8OxLPyea/P4nmxlecZvIsApO46r0ejK9YIR4ptoUt/ckSSFZ4EgPLdrpwL2ep
+          hash: sha384-yFW8OxLPyea/P4nmxlecZvIsApO46r0ejK9YIR4ptoUt/ckSSFZ4EgPLdrpwL2ep

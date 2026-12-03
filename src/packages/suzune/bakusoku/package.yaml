@@ -16,5 +16,4 @@ releases:
     integrity:
       file:
         - target: plugins/bakusoku.auf
-          hash: >-
-            sha384-R88BgBkWqGyNV7k17Rs1pdSExz5BvYpAjezWiQLL3xalz4LabnEKcZhBx2pSt7EB
+          hash: sha384-R88BgBkWqGyNV7k17Rs1pdSExz5BvYpAjezWiQLL3xalz4LabnEKcZhBx2pSt7EB

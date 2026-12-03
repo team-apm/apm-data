@@ -17,5 +17,4 @@ releases:
       archive: sha384-RF0lcuRMwtceaMqZ+ypITJ1OxwjXll4F/BAyySKaGdP1wPU3RM/XrHZegNmwY4pj
       file:
         - target: script/tim/モーションタイルＴ.anm
-          hash: >-
-            sha384-2WtdBzzKz6yVysPT/r+V3a8HJTOkSLULygnVY6mumg35L8pFgTuPcB0CTvZLwbMR
+          hash: sha384-2WtdBzzKz6yVysPT/r+V3a8HJTOkSLULygnVY6mumg35L8pFgTuPcB0CTvZLwbMR

@@ -22,8 +22,6 @@ releases:
       archive: sha384-1gqMh3PYknTAEIH/TdRKVylIMg6u32XlghoXOi6l6tulJ6vD/31RMR/+PGNZpnIp
       file:
         - target: script/tim/燃焼T.anm
-          hash: >-
-            sha384-oO9N+TDntXpCtpzLAhZH7FVU5BpcCv/kOMMaTOSXOdhyfhES9IxI5bfNt81zoaLZ
+          hash: sha384-oO9N+TDntXpCtpzLAhZH7FVU5BpcCv/kOMMaTOSXOdhyfhES9IxI5bfNt81zoaLZ
         - target: script/tim/T_burning_Module.dll
-          hash: >-
-            sha384-mWFEaYxJXe6C3hiP5zD4rK2EjEA34IUaQe26OGzDF8mZbkmyRvV+WRDHQCuhTjmL
+          hash: sha384-mWFEaYxJXe6C3hiP5zD4rK2EjEA34IUaQe26OGzDF8mZbkmyRvV+WRDHQCuhTjmL

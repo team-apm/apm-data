@@ -1,8 +1,7 @@
 id: aoytsk/dbgwnd
 name: デバッグウィンドウ
 overview: Aviutlの構造体やメッセージなどの情報を表示
-description: >-
-  「デバッグウィンドウ」はAviutlの構造体やメッセージなどの情報を表示するプラグインです。OutputDebugStringに対応しているのでスクリプトのデバッグ出力も表示できます。
+description: 「デバッグウィンドウ」はAviutlの構造体やメッセージなどの情報を表示するプラグインです。OutputDebugStringに対応しているのでスクリプトのデバッグ出力も表示できます。
 developer: aoytsk
 pageURL: https://aoytsk.blog.jp/aviutl/1545310.html
 downloadURLs:

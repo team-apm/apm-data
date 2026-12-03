@@ -17,5 +17,4 @@ releases:
       archive: sha384-HMT/1arlviLjwYH41qGQJs2QqIPnofJ5ME68YF3q1uPBVNt1IEIHkQRUREgk4S9U
       file:
         - target: script/tim/@網点分解T.anm
-          hash: >-
-            sha384-jKLA0MhnE64T8tAs6UC21QQQQJhkuBhYQbAJqrt+hZifxcM5fyKCo15yzaptCBvY
+          hash: sha384-jKLA0MhnE64T8tAs6UC21QQQQJhkuBhYQbAJqrt+hZifxcM5fyKCo15yzaptCBvY

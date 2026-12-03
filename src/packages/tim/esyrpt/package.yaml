@@ -17,5 +17,4 @@ releases:
       archive: sha384-VCsk5jvKfl4V1vbhmVWKKvbPHvyyE6sGPTv6BrIQjtV6DTXrnVSPpVfks4t9WoRR
       file:
         - target: script/tim/@簡易リピーター.anm
-          hash: >-
-            sha384-5+vKDCOZKN8Y/nbx/m5AZ9qDvRXtr4ZZ28Myw+rpZMhVP9EAo6lZTwCQjMEwxDe0
+          hash: sha384-5+vKDCOZKN8Y/nbx/m5AZ9qDvRXtr4ZZ28Myw+rpZMhVP9EAo6lZTwCQjMEwxDe0

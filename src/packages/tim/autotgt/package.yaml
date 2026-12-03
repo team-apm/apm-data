@@ -24,14 +24,10 @@ releases:
       archive: sha384-aE9nnFCBw54LK0vcTa308T1mpFuXDyemPKLASzDqyCXwpDOmuZ0JFsrLgJtDfHfX
       file:
         - target: script/tim/位置補正.cam
-          hash: >-
-            sha384-qMRtRcHtKeS3nqrxntQeCspDs38c2OVr2DcQgPj3e9ER0Q+V3FF/iRjIYC5jGih6
+          hash: sha384-qMRtRcHtKeS3nqrxntQeCspDs38c2OVr2DcQgPj3e9ER0Q+V3FF/iRjIYC5jGih6
         - target: script/tim/オートターゲット.cam
-          hash: >-
-            sha384-OkZgS502IVgMXIJ80br4T9I3O7XG7fwT1OWgEEyUPXiVhd+l+mRz/tBP92Wjwcqx
+          hash: sha384-OkZgS502IVgMXIJ80br4T9I3O7XG7fwT1OWgEEyUPXiVhd+l+mRz/tBP92Wjwcqx
         - target: script/tim/位置補正R.cam
-          hash: >-
-            sha384-GsyDQr3ejhFuFsUb1P1hc46mfUdXnFABm14EM5hncQRlxUj+KRaImZSm9gavX0ZP
+          hash: sha384-GsyDQr3ejhFuFsUb1P1hc46mfUdXnFABm14EM5hncQRlxUj+KRaImZSm9gavX0ZP
         - target: script/tim/オートターゲット100.cam
-          hash: >-
-            sha384-qgXC3tZvJf5/DBgtF6RJ2atBokyXzuhSqjwkGFCh1B9BVb6SPLwqfFSAQ8X/4cyA
+          hash: sha384-qgXC3tZvJf5/DBgtF6RJ2atBokyXzuhSqjwkGFCh1B9BVb6SPLwqfFSAQ8X/4cyA

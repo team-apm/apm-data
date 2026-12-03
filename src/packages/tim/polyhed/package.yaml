@@ -17,5 +17,4 @@ releases:
       archive: sha384-6IJmJqVdUar9VpJYE0o22+1ph2NkCT4WcJGZb3feQaCSiwCvwjhPOJFeGZbL8ou2
       file:
         - target: script/tim/正多面体.anm
-          hash: >-
-            sha384-k261DgF+QgfqwQtVq4Xe+idwYVTj2RgJgZ9fPjR7/mVEwsLjGtNMVQgXNEv7yyUO
+          hash: sha384-k261DgF+QgfqwQtVq4Xe+idwYVTj2RgJgZ9fPjR7/mVEwsLjGtNMVQgXNEv7yyUO

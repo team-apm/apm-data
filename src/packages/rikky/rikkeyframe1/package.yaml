@@ -26,5 +26,4 @@ releases:
     integrity:
       file:
         - target: rikkeyframe.auf
-          hash: >-
-            sha384-GgsP4nKX8SH4B0LUtxH4go8xUT8AzuxV0JWZfb5nzfXugYKe5TDCI/UFN5J6N1jA
+          hash: sha384-GgsP4nKX8SH4B0LUtxH4go8xUT8AzuxV0JWZfb5nzfXugYKe5TDCI/UFN5J6N1jA

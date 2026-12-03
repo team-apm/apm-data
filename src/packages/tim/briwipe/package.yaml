@@ -21,5 +21,4 @@ releases:
       archive: sha384-tGIeeUYPK6iV+SWEHyD1a281fv5kCrtK328Hrzsib66jlSikpWlzsFYprCEjNGdQ
       file:
         - target: script/tim/輝度ワイプ.anm
-          hash: >-
-            sha384-i7V/u2LHj6rh2gcp1kv5C8c7eUGH8/rlZEQNManjCsaJRFa6gs4/8AmF0tJwvp8e
+          hash: sha384-i7V/u2LHj6rh2gcp1kv5C8c7eUGH8/rlZEQNManjCsaJRFa6gs4/8AmF0tJwvp8e

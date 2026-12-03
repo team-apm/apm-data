@@ -17,5 +17,4 @@ releases:
       archive: sha384-ifTUE906xE4H7oVRYVsK2viVS846IN6ozMa6xqarsLY+wxPYKV4tpuMC/6TwD17b
       file:
         - target: script/tim/蜂の巣モザイク.anm
-          hash: >-
-            sha384-7y8WXAOaGl3AbSdWkqVNwlBntnY0spI42kLydw2AjNFW3RkBZIpS9Y3S9FR8gBaz
+          hash: sha384-7y8WXAOaGl3AbSdWkqVNwlBntnY0spI42kLydw2AjNFW3RkBZIpS9Y3S9FR8gBaz

@@ -17,5 +17,4 @@ releases:
       archive: sha384-hom78uCG7K+qBFMwwQRGkyQK0PxOdwx+jhjpYJD4DMaTUA1h7l+uVST+DHX4/C73
       file:
         - target: script/tim/@任意多角形カット.anm
-          hash: >-
-            sha384-wWiItR8uUCVLVqtXFXSGGi9EnttvCK58m2xpP8VPG7vapnRXAgvLNucB0bsB63JH
+          hash: sha384-wWiItR8uUCVLVqtXFXSGGi9EnttvCK58m2xpP8VPG7vapnRXAgvLNucB0bsB63JH

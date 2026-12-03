@@ -16,5 +16,4 @@ releases:
       archive: sha384-TOIQ2fFZCzAYkISBNkLNZ1g5aVBeF6tGyvFqC4uGhjEHreqrXV1skZzFDnobUkOL
       file:
         - target: script/yaseiNoMokuyaP/@花火.anm
-          hash: >-
-            sha384-dhy/Ht5rKRGbXE2fhfossqGDxNNJgTe9kjs+SALlWCDz2dK48JOS2EnZzU1Gj3dy
+          hash: sha384-dhy/Ht5rKRGbXE2fhfossqGDxNNJgTe9kjs+SALlWCDz2dK48JOS2EnZzU1Gj3dy

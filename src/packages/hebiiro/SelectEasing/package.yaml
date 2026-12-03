@@ -22,5 +22,4 @@ releases:
       archive: sha384-rktAcO6vo2Oki55xX5qIuYthzcdZFpXz1xkLCa7mejKSbT/k0wLtTBFUoVwBNW82
       file:
         - target: plugins/SelectEasing.auf
-          hash: >-
-            sha384-+N3+N2foDURoTvcpwaKy9847iu0A2pqF491amO/p54pD3uk3Ok6+uda3sX7Iys7g
+          hash: sha384-+N3+N2foDURoTvcpwaKy9847iu0A2pqF491amO/p54pD3uk3Ok6+uda3sX7Iys7g

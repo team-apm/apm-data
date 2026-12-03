@@ -20,8 +20,6 @@ releases:
       archive: sha384-9Gj9GYLPe5TLPejbAAxKZK2xuWgV9LYGxRWWsiRgM3QIWBpBvvemk+T+5rmMkNeQ
       file:
         - target: script/tim/@多色グラデーション.anm
-          hash: >-
-            sha384-d/IQ4WnzlrBekiMTQknI8uL7cd9s81qmRp8hwKPNubVUlJqiO089j5DAcLobUvaA
+          hash: sha384-d/IQ4WnzlrBekiMTQknI8uL7cd9s81qmRp8hwKPNubVUlJqiO089j5DAcLobUvaA
         - target: script/tim/４色グラデーション.anm
-          hash: >-
-            sha384-fLpNABYlJEEckPZPFRknelf6cCGvGn5KxfoYkHwk1Iko0XFpjM6uwGcUSV9kBbNT
+          hash: sha384-fLpNABYlJEEckPZPFRknelf6cCGvGn5KxfoYkHwk1Iko0XFpjM6uwGcUSV9kBbNT

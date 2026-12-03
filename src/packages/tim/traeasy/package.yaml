@@ -18,5 +18,4 @@ releases:
       archive: sha384-8mNs+cV2KMF6Ol9pQbr0/Em3McWLNYb7MmYlbUP+J33uKCm+iO/0LW0DL7uVFxab
       file:
         - target: script/tim/@TrackingラインEasy.anm
-          hash: >-
-            sha384-8IRXaU/KTF1khti7hB8xkjUSOtC+GkfEPapCm4CoVIRh5xnhbFrDwoMI8php/BDF
+          hash: sha384-8IRXaU/KTF1khti7hB8xkjUSOtC+GkfEPapCm4CoVIRh5xnhbFrDwoMI8php/BDF

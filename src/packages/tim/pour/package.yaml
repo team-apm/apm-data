@@ -18,5 +18,4 @@ releases:
       archive: sha384-wmKWx/8B7++u3mpYa3PXQNdZo2K8KYjVKcykXPc7mNknBfco7DrZeODkxL8Fg+/4
       file:
         - target: script/tim/注ぎT.anm
-          hash: >-
-            sha384-7XWlurSz/mNdchcXJ38ShP3BQF0ElW2OUMMj8QIYJeX93MRVD5X+Y6qH11EKVPy4
+          hash: sha384-7XWlurSz/mNdchcXJ38ShP3BQF0ElW2OUMMj8QIYJeX93MRVD5X+Y6qH11EKVPy4

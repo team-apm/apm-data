@@ -17,5 +17,4 @@ releases:
       archive: sha384-O4vQPAhiHceAqmg+/m+NO7YBYqHAsWJ8yME0yl6QX7x0w+xYzEAsKJ0SM6N91+rm
       file:
         - target: script/tim/@ワイヤー3D.anm
-          hash: >-
-            sha384-Kh8W+nRnFaB++3zHQUszQH/dkX/j2+W/Ihly8oV31NGzf7uMpw+Dk2EOne4baPwr
+          hash: sha384-Kh8W+nRnFaB++3zHQUszQH/dkX/j2+W/Ihly8oV31NGzf7uMpw+Dk2EOne4baPwr

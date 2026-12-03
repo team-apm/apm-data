@@ -17,12 +17,10 @@ releases:
       archive: sha384-1m4f3/cUkN2QaUjDhrgeajaA/Q1ucT/kS2EyZkXPNrystRr4ndCqmlRgrfvG+Mnd
       file:
         - target: bridge.dll
-          hash: >-
-            sha384-/C2QYLXsqWYpGSufI78N+dAwtOqjUsA79VL5gWQGtcBQFopiWBPjF97gLHqWisp3
+          hash: sha384-/C2QYLXsqWYpGSufI78N+dAwtOqjUsA79VL5gWQGtcBQFopiWBPjF97gLHqWisp3
   - version: v0.13
     integrity:
       archive: sha384-ctbtwlj/LWdgUPTebvTPXw27GSlf1av1VgTIcQ0jdKWq0xil2B8JxGDk0JYMz4Ak
       file:
         - target: bridge.dll
-          hash: >-
-            sha384-sroOD6MUty/pSAsv66c9Q8iIH0CFr2uHaD3djL18AhsWvtOfjI1fZxDcKPQap6Ph
+          hash: sha384-sroOD6MUty/pSAsv66c9Q8iIH0CFr2uHaD3djL18AhsWvtOfjI1fZxDcKPQap6Ph

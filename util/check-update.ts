@@ -12,7 +12,7 @@ import {
   remove,
   writeFile,
 } from 'fs-extra';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import { basename, extname, resolve } from 'path';
 import download from './lib/download';
 import generateHash from './lib/generateHash';

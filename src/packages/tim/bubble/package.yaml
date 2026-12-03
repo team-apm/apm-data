@@ -17,5 +17,4 @@ releases:
       archive: sha384-oPGq3pR3tqrlGXwCWC/HTIqvtaSWUNTom7ts6MJECnmnmV1SaEh1EBoSY35nLicL
       file:
         - target: script/tim/泡.obj
-          hash: >-
-            sha384-YiKTWu1yeFNBB5+RKRMYXjhWZbqtfNMV2naGB5yVdmxldrJnfxMO2puvy3o5T2Or
+          hash: sha384-YiKTWu1yeFNBB5+RKRMYXjhWZbqtfNMV2naGB5yVdmxldrJnfxMO2puvy3o5T2Or

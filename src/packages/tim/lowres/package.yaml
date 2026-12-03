@@ -18,5 +18,4 @@ releases:
       archive: sha384-tOh98Pg73VRcfWPNDNZwcHct2dCabwh+hbmgVE1fSjiUBQQA2AuJJKmMr13AGoSi
       file:
         - target: script/tim/低解像度T.anm
-          hash: >-
-            sha384-+IMeHPzK6cQ7TE/QvkuyGn+l7dTjGYoI5d7k3NG4YaWWY7Kfatdi5xo4giBmZnpO
+          hash: sha384-+IMeHPzK6cQ7TE/QvkuyGn+l7dTjGYoI5d7k3NG4YaWWY7Kfatdi5xo4giBmZnpO

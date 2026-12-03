@@ -12,13 +12,13 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       # release.ts decides whether each modified timestamp advances by
       # comparing the generated file against the copy already published on
       # main. checkout only fetches the ref being built, so without this
       # every file looks new and every timestamp is rewritten on every run.
       - run: git fetch --depth=1 origin main:main
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 'lts/*'
           cache: yarn
@@ -30,7 +30,7 @@ jobs:
       # in place instead of publishing data apm cannot read.
       - run: yarn run lint:jsonschema
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v4
+        uses: peaceiris/actions-gh-pages@v4.1.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: main

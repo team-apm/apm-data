@@ -13,8 +13,8 @@ jobs:
       TZ: 'Asia/Tokyo'
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 'lts/*'
           cache: yarn
@@ -39,7 +39,7 @@ jobs:
         continue-on-error: true
         run: yarn run lint:jsonschema
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@v8.1.3
         with:
           # Add a CREATE_PR_TOKEN secret holding a personal access token to have
           # the pull request trigger workflows the normal way; the fallback keeps

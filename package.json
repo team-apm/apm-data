@@ -58,7 +58,7 @@
     "npm-run-all2": "^8.0.4",
     "prettier": "^3.10.2",
     "prettier-plugin-packagejson": "^2.5.22",
-    "ssri": "^13.0.1",
+    "ssri": "^14.0.0",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.67.0"

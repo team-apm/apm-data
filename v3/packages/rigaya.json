@@ -9,7 +9,7 @@
       "developer": "rigaya",
       "pageURL": "https://rigaya34589.blog.fc2.com/blog-category-25.html",
       "downloadURLs": [
-        "https://1drv.ms/f/s!AsYziax1Q91rpA_zeixfUoylnZ9K"
+        "https://github.com/rigaya/AviutlColor/releases/latest"
       ],
       "latestVersion": "0.02",
       "files": [
@@ -28,6 +28,28 @@
         {
           "filename": "plugins/AviutlColor.ini",
           "archivePath": "AviutlColor_0.02"
+        }
+      ],
+      "releases": [
+        {
+          "version": "0.02",
+          "integrity": {
+            "archive": "sha384-5WodXaktmk2hvOS4/FsGC6rLtCo7McYLoRNnhUVn0pfbY6K2XJK/UBV4DJ8CIP9F",
+            "file": [
+              {
+                "target": "plugins/color_bt2020nc.auc",
+                "hash": "sha384-PiKnm7rcGrm+D5Vt/hs94iNI8630H1zl7Lznrt5EFPbbp+HK8UyEh34sV1SqW0+r"
+              },
+              {
+                "target": "plugins/color_bt601.auc",
+                "hash": "sha384-taP187UuFZJ23BzzjHDAFu+IN4hM5d1eK8YbEjlz5iqZKTAJmAHSlerFhcOyf4dQ"
+              },
+              {
+                "target": "plugins/color_bt709.auc",
+                "hash": "sha384-DKrtjdYB7aUtNso1yEMYcsm2s7QmvyWwiYI4untwVbgw66K69dQItBZ29BHNenRP"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1955,13 +1977,27 @@
       "originalDeveloper": "aji",
       "pageURL": "https://rigaya34589.blog.fc2.com/blog-category-14.html",
       "downloadURLs": [
-        "https://1drv.ms/f/s!AsYziax1Q91rhBs2o7PMtyiEP8gC"
+        "https://github.com/rigaya/afs/releases/latest"
       ],
       "latestVersion": "7.5a+22",
       "files": [
         {
           "filename": "afsvf.auf",
           "archivePath": "afs_7.5a+22"
+        }
+      ],
+      "releases": [
+        {
+          "version": "7.5a+22",
+          "integrity": {
+            "archive": "sha384-KiW6d+jYStoo7+umsdsu3cAX5X7GZEEI9RaeWdO9Gm84a3R48D+IIlVjH9XpFahB",
+            "file": [
+              {
+                "target": "afsvf.auf",
+                "hash": "sha384-lU2hJYRZVgAwUKtWZAjC7X75p7o8TvFQyA5l9nFe8SyVsR5JaGEkmfVDJz/A6knr"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1974,13 +2010,26 @@
       "originalDeveloper": "flash3kyuu",
       "pageURL": "https://rigaya34589.blog.fc2.com/blog-category-15.html",
       "downloadURLs": [
-        "https://1drv.ms/f/s!AsYziax1Q91rhEGimA7oABVfdmkE"
+        "https://github.com/rigaya/bandingMT_simd/releases/latest"
       ],
-      "latestVersion": "v17+8",
+      "latestVersion": "+9",
       "files": [
         {
-          "filename": "plugins/bandingMT_simd.auf",
-          "archivePath": "bandingMT_simd_v17+8"
+          "filename": "plugins/bandingMT_simd.auf"
+        }
+      ],
+      "releases": [
+        {
+          "version": "+9",
+          "integrity": {
+            "archive": "sha384-Dq6DBNRLO+WsqXIihL2K5YOZiAr6ZLRgo2sNsYdWggQR9BR+TmF/5Gjf7dLB4jHw",
+            "file": [
+              {
+                "target": "plugins/bandingMT_simd.auf",
+                "hash": "sha384-XpMGqDBKHWI7u2xv2iVe2Z2WjtSXZPG7TWPL2tp09ceyDOF7LClJAcDxUlmkjm2T"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1993,7 +2042,7 @@
       "originalDeveloper": "MakKi",
       "pageURL": "https://rigaya34589.blog.fc2.com/blog-category-20.html",
       "downloadURLs": [
-        "https://1drv.ms/f/s!AsYziax1Q91rlQoaLBz34MoNMe69"
+        "https://github.com/rigaya/delogo/releases/tag/%2Br17"
       ],
       "latestVersion": "r17",
       "files": [
@@ -2004,6 +2053,24 @@
         {
           "filename": "plugins/logoscan.auf",
           "archivePath": "delogoSIMD_r17"
+        }
+      ],
+      "releases": [
+        {
+          "version": "r17",
+          "integrity": {
+            "archive": "sha384-9qtH8+MebRuoQDQ6dS/o6MHNOzbJn98v+VBiZOk3Lnzlm4EIkXads3GEh4u79gv6",
+            "file": [
+              {
+                "target": "plugins/delogo.auf",
+                "hash": "sha384-mvExzb1n8wPgwRFfXwrVbfVex4qhP+Ygmf4pgJhJuM+WGkY0+D9sptlTRW5WMvqg"
+              },
+              {
+                "target": "plugins/logoscan.auf",
+                "hash": "sha384-Ffv04GdE4he5edX5Z9hV0WXejI6/tW775vC9cAQ1OTuCZAadxJaGlQGBxq01xyyG"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2016,13 +2083,26 @@
       "originalDeveloper": "flash3kyuu",
       "pageURL": "https://rigaya34589.blog.fc2.com/blog-category-11.html",
       "downloadURLs": [
-        "https://1drv.ms/u/s!AsYziax1Q91rgjecLz36N1c41syz?e=7BeQTq"
+        "https://github.com/rigaya/edgelevelMT/releases/latest"
       ],
-      "latestVersion": "v9",
+      "latestVersion": "v10",
       "files": [
         {
-          "filename": "plugins/edgelevelMT.auf",
-          "archivePath": "edgelevelMTv9"
+          "filename": "plugins/edgelevelMT.auf"
+        }
+      ],
+      "releases": [
+        {
+          "version": "v10",
+          "integrity": {
+            "archive": "sha384-cPR2mA54RM10eSuO0qyfwBqO7VH6/1cGDx0L9DJX2rO/BTfmjcuNj42es1UXkdcF",
+            "file": [
+              {
+                "target": "plugins/edgelevelMT.auf",
+                "hash": "sha384-yiFGcnivPAGy96RyhL+U7JREZfjJV3GRSvtlIRLqNXvqZShOoawudX6j1uI68Jo8"
+              }
+            ]
+          }
         }
       ]
     },

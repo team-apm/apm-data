@@ -124,11 +124,9 @@ function isProbeable(url: string): boolean {
 /**
  * Requests a URL once and reports the resulting status.
  * @param {string} url - The URL to request.
- * @returns {Promise<{ status: number; error?: string }>} 0 on a network failure.
+ * @returns {Promise<Omit<Result, keyof Target>>} 0 on a network failure.
  */
-async function requestOnce(
-  url: string,
-): Promise<{ status: number; error?: string }> {
+async function requestOnce(url: string): Promise<Omit<Result, keyof Target>> {
   try {
     const response = await fetch(url, {
       redirect: 'follow',

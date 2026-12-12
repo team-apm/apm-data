@@ -9,6 +9,7 @@ pageURL: https://scrapbox.io/ePi5131/export2clipboard
 downloadURLs:
   - https://scrapbox.io/ePi5131/export2clipboard
 latestVersion: 2020/09/04
+isHidden: true
 files:
   - filename: plugins/export2clipboard.auf
 releases:

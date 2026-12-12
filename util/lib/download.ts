@@ -1,24 +1,13 @@
 import { createWriteStream, ensureDir } from 'fs-extra';
-import https from 'https';
 import { dirname } from 'path';
+import { Readable } from 'stream';
+import { pipeline } from 'stream/promises';
 
 export default async function download(url: string, archivePath: string) {
-  return new Promise<void>((resolve, reject) => {
-    https.get(url, (res) => {
-      if (res.statusCode === 200) {
-        void ensureDir(dirname(archivePath)).then(() => {
-          const outArchive = createWriteStream(archivePath, 'binary');
-
-          res
-            .pipe(outArchive)
-            .on('close', () => {
-              outArchive.close(() => resolve());
-            })
-            .on('error', reject);
-        });
-      } else if (res.statusCode === 302 && res.headers.location) {
-        void download(res.headers.location, archivePath).then(() => resolve());
-      }
-    });
-  });
+  const res = await fetch(url);
+  if (!res.ok || !res.body) {
+    throw new Error(`Failed to download ${url}: HTTP ${res.status}`);
+  }
+  await ensureDir(dirname(archivePath));
+  await pipeline(Readable.fromWeb(res.body), createWriteStream(archivePath));
 }

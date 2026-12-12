@@ -14,10 +14,15 @@ latestVersion: 最新
 isContinuous: true
 files:
   - filename: plugins/lwcolor.auc
+    archivePath: AviUtl
   - filename: plugins/lwdumper.auf
+    archivePath: AviUtl
   - filename: plugins/lwinput.aui
+    archivePath: AviUtl
   - filename: plugins/lwinput64.aui
+    archivePath: AviUtl
   - filename: plugins/lwmuxer.auf
+    archivePath: AviUtl
   - filename: lwcolor.auc
     isObsolete: true
   - filename: lwdumper.auf

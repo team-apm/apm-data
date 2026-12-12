@@ -43,6 +43,8 @@ type Target = {
   index?: number;
   kind: 'download' | 'page';
   url: string;
+  /** isHidden のパッケージ。未インストールの利用者には一覧に出ない */
+  hidden?: boolean;
 };
 
 type Result = Target & { status: number; error?: string; tls?: boolean };
@@ -66,14 +68,16 @@ function collectTargets(): Target[] {
         id?: string;
         pageURL?: string;
         downloadURLs?: string[];
+        isHidden?: boolean;
       };
       const owner = obj.id ?? `${developer.name}/${pkg.name}`;
+      const hidden = obj.isHidden === true;
       obj.downloadURLs?.forEach((url, index) => {
         if (isProbeable(url))
-          targets.push({ owner, index, kind: 'download', url });
+          targets.push({ owner, index, kind: 'download', url, hidden });
       });
       if (obj.pageURL && isProbeable(obj.pageURL))
-        targets.push({ owner, kind: 'page', url: obj.pageURL });
+        targets.push({ owner, kind: 'page', url: obj.pageURL, hidden });
     }
   }
 
@@ -206,7 +210,9 @@ function report(results: Result[]): void {
   const reachable = (r: Result) => r.status >= 200 && r.status < 400;
   // 証明書チェーンの問題は「配布が消えた」ではないので、失敗として数えない
   const tlsOnly = results.filter((r) => !reachable(r) && r.tls);
-  const failed = results.filter((r) => !reachable(r) && !r.tls);
+  // 隠したものは対応済み。件数に入れると毎週同じ行が並び、新しく切れたものが埋もれる
+  const hidden = results.filter((r) => !reachable(r) && !r.tls && r.hidden);
+  const failed = results.filter((r) => !reachable(r) && !r.tls && !r.hidden);
 
   // apm は downloadURLs[0] しか使わず、2 番目以降にフォールバックしない
   // (apm の src/main/services/packageInstall.ts)。先頭が死んでいるものだけが
@@ -272,6 +278,21 @@ function report(results: Result[]): void {
     );
     out.push('');
     table(tlsOnly);
+  }
+  // pageURL と downloadURLs[0] が同じ URL のことが多く、そのままだと同じ行が 2 回並ぶ
+  const hiddenRows = hidden.filter(
+    (r, i) =>
+      hidden.findIndex((h) => h.owner === r.owner && h.url === r.url) === i,
+  );
+  if (hiddenRows.length) {
+    out.push(`## 参考: 隠したパッケージ — ${hiddenRows.length} 件`);
+    out.push('');
+    out.push(
+      '`isHidden` にしたため、まだインストールしていない利用者の一覧には出ません。' +
+        'ここから消えたら配布が戻ったということなので、隠すのをやめられます。',
+    );
+    out.push('');
+    table(hiddenRows);
   }
   console.log(out.join('\n'));
 }

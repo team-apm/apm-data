@@ -18,7 +18,6 @@ files:
   - filename: plugins/ultimate
     archivePath: plugins
     isDirectory: true
-    isUninstallOnly: true
   - filename: plugins/ultimate.auf
     archivePath: plugins
   - filename: plugins/ultimate.aul

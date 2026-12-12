@@ -16,6 +16,7 @@ import * as yaml from 'js-yaml';
 import { basename, extname, join, resolve } from 'path';
 import download from './lib/download';
 import generateHash from './lib/generateHash';
+import locateArchivePaths from './lib/locateArchivePaths';
 import unzip from './lib/unzip';
 const { whiteBright, green, yellow, cyanBright, red } = chalk;
 
@@ -126,17 +127,6 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
       return result;
     }
 
-    packageItem.latestVersion = latestTag;
-
-    result.updateAvailable = true;
-    result.message.push(
-      whiteBright(id) +
-        ' ' +
-        yellow(currentVersion) +
-        ' ' +
-        cyanBright(latestTag),
-    );
-
     // Create integrity
     const oldReleaseObj = packageItem?.releases?.[0];
     if (oldReleaseObj) {
@@ -191,6 +181,7 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
       await unzip(archivePath, unzippedPath);
 
       const archiveHash = await generateHash(archivePath);
+      const archivePaths = locateArchivePaths(packageItem.files, unzippedPath);
 
       const oldIntegrityFileArray = oldReleaseObj?.integrity?.file;
       const newIntegrityFileArray = [];
@@ -199,8 +190,10 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
         for (const integrityFileData of oldIntegrityFileArray) {
           const targetFilename = integrityFileData.target;
           const targetFileArchivePath =
-            filesArray.find((value) => value.filename === targetFilename)
-              ?.archivePath ?? '';
+            (archivePaths.has(targetFilename)
+              ? archivePaths.get(targetFilename)
+              : filesArray.find((value) => value.filename === targetFilename)
+                  ?.archivePath) ?? '';
           const targetPath = resolve(
             unzippedPath,
             targetFileArchivePath,
@@ -215,11 +208,35 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
         }
       }
 
+      for (const file of packageItem.files) {
+        if (!archivePaths.has(file.filename)) continue;
+        const newArchivePath = archivePaths.get(file.filename);
+        if (newArchivePath === file.archivePath) continue;
+        if (newArchivePath === undefined) delete file.archivePath;
+        else file.archivePath = newArchivePath;
+        result.message.push(
+          whiteBright(id) +
+            ' ' +
+            cyanBright(
+              file.filename + ' archivePath: ' + (newArchivePath ?? '(root)'),
+            ),
+        );
+      }
       packageItem.releases!.unshift({
         version: latestTag,
         integrity: { archive: archiveHash, file: newIntegrityFileArray },
       });
     }
+
+    packageItem.latestVersion = latestTag;
+    result.updateAvailable = true;
+    result.message.push(
+      whiteBright(id) +
+        ' ' +
+        yellow(currentVersion) +
+        ' ' +
+        cyanBright(latestTag),
+    );
   } catch (e) {
     if (e instanceof Error) {
       if ('status' in e && e.status === 404) {

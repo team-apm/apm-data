@@ -6,13 +6,20 @@ developer: ePi
 originalDeveloper: yu_noimage_
 dependencies:
   - exedit0.92
-pageURL: https://scrapbox.io/ePi5131/Auls%E3%83%A1%E3%83%A2%E3%83%AA%E5%8F%82%E7%85%A7%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3
+pageURL: https://github.com/ePi5131/auls_memref_patch
 downloadURLs:
-  - https://scrapbox.io/ePi5131/Auls%E3%83%A1%E3%83%A2%E3%83%AA%E5%8F%82%E7%85%A7%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3
-latestVersion: 2021/05/23
+  - https://github.com/ePi5131/auls_memref_patch/releases/latest
+latestVersion: 2024-03-30_01-11
 files:
   - filename: plugins/auls_memref.auf
+    archivePath: auls_memref/
 releases:
+  - version: 2024-03-30_01-11
+    integrity:
+      archive: sha384-G1KM5e3VkT/WigdrnXZYwISLNhEFHlXGYTGMPmLXb3zfewVljJgO9oYY9QlQhpol
+      file:
+        - target: plugins/auls_memref.auf
+          hash: sha384-04n/ptx7qaa0LA9ILVZPwvT7/TU7Ha4asnRtQ5FSSBtF/zHL68wou3ySavZJu31J
   - version: 2021/05/23
     integrity:
       file:

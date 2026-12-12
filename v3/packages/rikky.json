@@ -222,7 +222,7 @@
       "developer": "rikky",
       "pageURL": "https://www.nicovideo.jp/watch/sm26625892",
       "downloadURLs": [
-        "https://hazumurhythm.com/a/3Os/"
+        "https://cumulo.works/downloads/fan_clipping"
       ],
       "latestVersion": "ver3",
       "nicommons": "sm26625892",
@@ -232,6 +232,24 @@
         },
         {
           "filename": "script/扇クリッピングR/扇クリッピングR.anm"
+        }
+      ],
+      "releases": [
+        {
+          "version": "ver3",
+          "integrity": {
+            "archive": "sha384-klCVAMI5unmxKGZ39bv5dUwvGto+M/VqM9zpr7pP0pGf4DQEAA+Myqp/xTtF+E67",
+            "file": [
+              {
+                "target": "script/扇クリッピングR/fan_clipping.lua",
+                "hash": "sha384-A8YOgkZaqJpMApYKCrPhETlycqvv2UUc/tlZpBx9EMpIrZBk4aR6+gR5+k5GCIsn"
+              },
+              {
+                "target": "script/扇クリッピングR/扇クリッピングR.anm",
+                "hash": "sha384-2m4mocyMB0S9TF6vKyYozD2f7SPlPE25wOFfc+izky8teslZtDsybjGbqdBbOv2l"
+              }
+            ]
+          }
         }
       ]
     },

@@ -20,7 +20,13 @@ import unzip from './lib/unzip';
 const { whiteBright, green, yellow, cyanBright, red } = chalk;
 
 // Options
-const exclude = ['oov/PSDToolKit']; // IDs that won't be checked
+const exclude = [
+  'oov/PSDToolKit',
+  // The repository's latest release is UltimatePlugin, not this package
+  'hebiiro/python32',
+  // v2 places curve_editor.lua next to exedit.auf, which `files` cannot express
+  'mimaraka/curveeditor',
+]; // IDs that won't be checked
 const PACKAGES_DIR_PATH = 'src/packages/'; // Path to packages directory
 
 const octokit = new Octokit({ auth: process.env.GITHUB_TOKEN });

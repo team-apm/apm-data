@@ -52,9 +52,9 @@ jobs:
             echo '配布元が消えたパッケージを直すには「作者が今どこで配布しているか」を確定する必要があり、それは人間の判断です。このワークフローは検知だけを担当します。'
           } > "$body_file"
 
-          # ラベルがまだ無い初回は gh がエラーを返すので、空として扱う
+          # 失敗を空として扱うと 2 本目の issue が立つので、ここで止める
           existing=$(gh issue list --repo "$REPO" --state open --label link-health \
-            --json number --jq '.[0].number // empty' 2>/dev/null || true)
+            --json number --jq '.[0].number // empty')
 
           if grep -q '^すべての配布 URL に到達できました。$' "$RUNNER_TEMP/report.md"; then
             if [ -n "$existing" ]; then

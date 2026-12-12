@@ -222,10 +222,10 @@ function report(results: Result[]): void {
     `検査した URL: ${results.length} 件 / 到達できなかったもの: ${failed.length} 件`,
   );
   out.push('');
-  if (failed.length === 0 && tlsOnly.length === 0) {
+  // 証明書の参考枠だけが残っても到達できている扱いにし、追跡 issue を閉じる
+  if (failed.length === 0) {
     out.push('すべての配布 URL に到達できました。');
-    console.log(out.join('\n'));
-    return;
+    out.push('');
   }
 
   const table = (rows: Result[]) => {

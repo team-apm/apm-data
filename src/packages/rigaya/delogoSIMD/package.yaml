@@ -6,10 +6,19 @@ developer: rigaya
 originalDeveloper: MakKi
 pageURL: https://rigaya34589.blog.fc2.com/blog-category-20.html
 downloadURLs:
-  - https://1drv.ms/f/s!AsYziax1Q91rlQoaLBz34MoNMe69
+  - https://github.com/rigaya/delogo/releases/tag/%2Br17
 latestVersion: r17
 files:
   - filename: plugins/delogo.auf
     archivePath: delogoSIMD_r17
   - filename: plugins/logoscan.auf
     archivePath: delogoSIMD_r17
+releases:
+  - version: r17
+    integrity:
+      archive: sha384-9qtH8+MebRuoQDQ6dS/o6MHNOzbJn98v+VBiZOk3Lnzlm4EIkXads3GEh4u79gv6
+      file:
+        - target: plugins/delogo.auf
+          hash: sha384-mvExzb1n8wPgwRFfXwrVbfVex4qhP+Ygmf4pgJhJuM+WGkY0+D9sptlTRW5WMvqg
+        - target: plugins/logoscan.auf
+          hash: sha384-Ffv04GdE4he5edX5Z9hV0WXejI6/tW775vC9cAQ1OTuCZAadxJaGlQGBxq01xyyG

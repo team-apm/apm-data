@@ -29,6 +29,8 @@
   "oov/PSDToolKit": "psdtoolkit_v[0-9\\.]+(beta[0-9]+)?",
   "oov/RelMovieHandle": "relmoviehandle_v[0-9\\.]+",
   "oov/textassist": "aviutl_textassist_v[0-9\\.]+",
+  "rigaya/bandingMTSIMD": "aviutl_bandingMT_simd_\\+[0-9]+",
+  "rigaya/edgelevelMT": "aviutl_edgelevelMT_v[0-9]+",
   "rigaya/ffmpegOut": "ffmpegOut_[0-9\\.]+",
   "rigaya/NVEnc": "Aviutl_NVEnc_[0-9\\.]+",
   "rigaya/QSVEnc": "Aviutl_QSVEnc_[0-9\\.]+",

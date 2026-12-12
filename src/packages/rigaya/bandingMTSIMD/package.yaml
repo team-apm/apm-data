@@ -6,8 +6,14 @@ developer: rigaya
 originalDeveloper: flash3kyuu
 pageURL: https://rigaya34589.blog.fc2.com/blog-category-15.html
 downloadURLs:
-  - https://1drv.ms/f/s!AsYziax1Q91rhEGimA7oABVfdmkE
-latestVersion: v17+8
+  - https://github.com/rigaya/bandingMT_simd/releases/latest
+latestVersion: '+9'
 files:
   - filename: plugins/bandingMT_simd.auf
-    archivePath: bandingMT_simd_v17+8
+releases:
+  - version: '+9'
+    integrity:
+      archive: sha384-Dq6DBNRLO+WsqXIihL2K5YOZiAr6ZLRgo2sNsYdWggQR9BR+TmF/5Gjf7dLB4jHw
+      file:
+        - target: plugins/bandingMT_simd.auf
+          hash: sha384-XpMGqDBKHWI7u2xv2iVe2Z2WjtSXZPG7TWPL2tp09ceyDOF7LClJAcDxUlmkjm2T

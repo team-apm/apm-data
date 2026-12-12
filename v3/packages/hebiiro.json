@@ -2443,8 +2443,7 @@
         {
           "filename": "plugins/ultimate",
           "archivePath": "plugins",
-          "isDirectory": true,
-          "isUninstallOnly": true
+          "isDirectory": true
         },
         {
           "filename": "plugins/ultimate.auf",

@@ -26,6 +26,8 @@ const exclude = [
   'hebiiro/python32',
   // v2 places curve_editor.lua next to exedit.auf, which `files` cannot express
   'mimaraka/curveeditor',
+  // From +r18 the AviUtl archive drops logoscan.auf, so stay on +r17
+  'rigaya/delogoSIMD',
 ]; // IDs that won't be checked
 const PACKAGES_DIR_PATH = 'src/packages/'; // Path to packages directory
 

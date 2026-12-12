@@ -5,7 +5,7 @@ description: Aviutlの色空間変換プラグインです。
 developer: rigaya
 pageURL: https://rigaya34589.blog.fc2.com/blog-category-25.html
 downloadURLs:
-  - https://1drv.ms/f/s!AsYziax1Q91rpA_zeixfUoylnZ9K
+  - https://github.com/rigaya/AviutlColor/releases/latest
 latestVersion: '0.02'
 files:
   - filename: plugins/color_bt2020nc.auc
@@ -16,3 +16,14 @@ files:
     archivePath: AviutlColor_0.02
   - filename: plugins/AviutlColor.ini
     archivePath: AviutlColor_0.02
+releases:
+  - version: '0.02'
+    integrity:
+      archive: sha384-5WodXaktmk2hvOS4/FsGC6rLtCo7McYLoRNnhUVn0pfbY6K2XJK/UBV4DJ8CIP9F
+      file:
+        - target: plugins/color_bt2020nc.auc
+          hash: sha384-PiKnm7rcGrm+D5Vt/hs94iNI8630H1zl7Lznrt5EFPbbp+HK8UyEh34sV1SqW0+r
+        - target: plugins/color_bt601.auc
+          hash: sha384-taP187UuFZJ23BzzjHDAFu+IN4hM5d1eK8YbEjlz5iqZKTAJmAHSlerFhcOyf4dQ
+        - target: plugins/color_bt709.auc
+          hash: sha384-DKrtjdYB7aUtNso1yEMYcsm2s7QmvyWwiYI4untwVbgw66K69dQItBZ29BHNenRP

@@ -6,8 +6,15 @@ developer: rigaya
 originalDeveloper: aji
 pageURL: https://rigaya34589.blog.fc2.com/blog-category-14.html
 downloadURLs:
-  - https://1drv.ms/f/s!AsYziax1Q91rhBs2o7PMtyiEP8gC
+  - https://github.com/rigaya/afs/releases/latest
 latestVersion: 7.5a+22
 files:
   - filename: afsvf.auf
     archivePath: afs_7.5a+22
+releases:
+  - version: 7.5a+22
+    integrity:
+      archive: sha384-KiW6d+jYStoo7+umsdsu3cAX5X7GZEEI9RaeWdO9Gm84a3R48D+IIlVjH9XpFahB
+      file:
+        - target: afsvf.auf
+          hash: sha384-lU2hJYRZVgAwUKtWZAjC7X75p7o8TvFQyA5l9nFe8SyVsR5JaGEkmfVDJz/A6knr

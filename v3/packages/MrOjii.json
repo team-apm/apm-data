@@ -17,19 +17,24 @@
       "isContinuous": true,
       "files": [
         {
-          "filename": "plugins/lwcolor.auc"
+          "filename": "plugins/lwcolor.auc",
+          "archivePath": "AviUtl"
         },
         {
-          "filename": "plugins/lwdumper.auf"
+          "filename": "plugins/lwdumper.auf",
+          "archivePath": "AviUtl"
         },
         {
-          "filename": "plugins/lwinput.aui"
+          "filename": "plugins/lwinput.aui",
+          "archivePath": "AviUtl"
         },
         {
-          "filename": "plugins/lwinput64.aui"
+          "filename": "plugins/lwinput64.aui",
+          "archivePath": "AviUtl"
         },
         {
-          "filename": "plugins/lwmuxer.auf"
+          "filename": "plugins/lwmuxer.auf",
+          "archivePath": "AviUtl"
         },
         {
           "filename": "lwcolor.auc",

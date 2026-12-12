@@ -10,6 +10,7 @@ pageURL: https://scrapbox.io/ePi5131/AulsPNG%E5%87%BA%E5%8A%9B_%E3%83%90%E3%82%B
 downloadURLs:
   - https://scrapbox.io/ePi5131/AulsPNG%E5%87%BA%E5%8A%9B_%E3%83%90%E3%82%B0%E4%BF%AE%E6%AD%A3
 latestVersion: 2021/11/29
+isHidden: true
 files:
   - filename: plugins/auls_outputpng.auf
 releases:

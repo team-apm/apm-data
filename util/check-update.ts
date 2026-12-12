@@ -13,7 +13,7 @@ import {
   writeFile,
 } from 'fs-extra';
 import * as yaml from 'js-yaml';
-import { basename, extname, resolve } from 'path';
+import { basename, extname, join, resolve } from 'path';
 import download from './lib/download';
 import generateHash from './lib/generateHash';
 import unzip from './lib/unzip';
@@ -72,10 +72,34 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
     }
 
     if (id === 'MrOjii/LSMASHWorks' && packageItem.directURL) {
-      const newDownloadUrl = res.data.assets.find((asset) =>
+      const newAsset = res.data.assets.find((asset) =>
         asset.name.includes('Mr-Ojii_Mr-Ojii'),
-      )!.browser_download_url;
+      )!;
+      const newDownloadUrl = newAsset.browser_download_url;
       if (newDownloadUrl && packageItem.directURL !== newDownloadUrl) {
+        const archivePath = resolve('util/temp/archive', newAsset.name);
+        await download(newDownloadUrl, archivePath);
+        const unzippedPath = resolve(
+          'util/temp',
+          basename(archivePath, extname(archivePath)),
+        );
+        await unzip(archivePath, unzippedPath);
+        const missingFiles = packageItem.files
+          .filter((file) => !file.isObsolete && !file.isUninstallOnly)
+          .map((file) => join(file.archivePath ?? '', basename(file.filename)))
+          .filter((file) => !existsSync(resolve(unzippedPath, file)));
+        if (missingFiles.length > 0) {
+          result.message.push(
+            whiteBright(id) +
+              ' ' +
+              red(
+                'The directURL was not updated because the new archive lacks: ' +
+                  missingFiles.join(', '),
+              ),
+          );
+          return result;
+        }
+
         packageItem.directURL = newDownloadUrl;
         result.updateAvailable = true;
         result.message.push(

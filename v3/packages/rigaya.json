@@ -1444,9 +1444,25 @@
           "isInstallOnly": true
         },
         {
-          "filename": "plugins/VCEEnc_stg",
+          "filename": "plugins/AV1",
           "archivePath": "plugins",
           "isDirectory": true
+        },
+        {
+          "filename": "plugins/H.264",
+          "archivePath": "plugins",
+          "isDirectory": true
+        },
+        {
+          "filename": "plugins/HEVC",
+          "archivePath": "plugins",
+          "isDirectory": true
+        },
+        {
+          "filename": "plugins/VCEEnc_stg",
+          "archivePath": "plugins",
+          "isDirectory": true,
+          "isUninstallOnly": true
         },
         {
           "filename": "exe_files",

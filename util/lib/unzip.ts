@@ -7,9 +7,8 @@ export default async function unzip(zipPath: string, outputPath: string) {
     overwrite: 'a',
   });
 
-  return new Promise<void>((resolve) => {
-    zipStream.once('end', () => {
-      resolve();
-    });
+  return new Promise<void>((resolve, reject) => {
+    zipStream.once('end', resolve);
+    zipStream.once('error', reject);
   });
 }

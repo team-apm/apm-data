@@ -10,6 +10,7 @@ pageURL: https://github.com/HolyWu/L-SMASH-Works
 downloadURLs:
   - https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest
 latestVersion: 最新
+isHidden: true
 isContinuous: true
 files:
   - filename: plugins/lwcolor.auc

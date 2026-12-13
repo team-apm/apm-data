@@ -45,6 +45,10 @@
       ],
       "latestVersion": "v1.06",
       "nicommons": "sm39679253",
+      "conflicts": [
+        "ePi/patch",
+        "nazono/patch"
+      ],
       "files": [
         {
           "filename": "plugins/bakusoku.auf",

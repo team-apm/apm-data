@@ -6,10 +6,11 @@ description: >-
   のHolyWu氏版です。Mr-Ojii氏により毎日最新のffmpegを用いてビルドされています。
 developer: HolyWu
 originalDeveloper: VFR-maniac
-pageURL: https://github.com/Mr-Ojii/L-SMASH-Works
+pageURL: https://github.com/HolyWu/L-SMASH-Works
 downloadURLs:
   - https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/latest
 latestVersion: 最新
+isHidden: true
 isContinuous: true
 files:
   - filename: plugins/lwcolor.auc

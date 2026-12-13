@@ -17,6 +17,11 @@
     テキストSE.anm, ドカベン.anm, ハーフトーン(g).anm, ひらがな小さ.anm, ベベルとエンボス(g).anm,
     円状音声波形.anm, 角丸四角形.obj, 角丸正多角形.obj, 任意軸回転.anm, 非弾性衝突.tra, 麻雀牌スクリプト.zip,
     満ち欠け円.obj, 漫画化v3.zip
+- url: https://www.dropbox.com/sh/5p6csw5huqudthc/AADhueJomEPiTW3EPFgMPDhUa
+  developer: kaisatsu
+  description: >-
+    スクリプトの例: @バック.tra, スケールワイプ.anm, なめらか縁取り.anm, バウンド.tra, 減衰振動.tra,
+    減衰振動(微分).tra, 光彩.anm, 光彩内側(仮).anm
 - url: https://github.com/karoterra/aviutl-scripts
   developer: karoterra
   description: 'スクリプトの例: @サムネチェック.obj, @ヨッシーアイランド.obj, Karoterra.lua, タイル素材切り出し.anm'

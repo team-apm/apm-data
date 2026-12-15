@@ -61,7 +61,7 @@
     "prettier-plugin-packagejson": "^2.5.22",
     "ssri": "^14.0.0",
     "tsx": "^4.23.15",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0"
   },
   "packageManager": "yarn@1.22.22"

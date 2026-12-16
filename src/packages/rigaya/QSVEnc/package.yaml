@@ -8,7 +8,7 @@ developer: rigaya
 pageURL: https://github.com/rigaya/QSVEnc#readme
 downloadURLs:
   - https://github.com/rigaya/QSVEnc/releases/latest
-latestVersion: '8.28'
+latestVersion: '8.40'
 files:
   - filename: plugins/QSVEnc.auo
     archivePath: plugins
@@ -30,6 +30,12 @@ files:
     isDirectory: true
     isUninstallOnly: true
 releases:
+  - version: '8.40'
+    integrity:
+      archive: sha384-KF6r5gOHnDXE+6fyKQ2+lJ9v/nJq3Zp8FLxXvs5x2M7WiZvM2SjpOU/R1zp+QnqD
+      file:
+        - target: plugins/QSVEnc.auo
+          hash: sha384-mc8TCEg2rl0E+yCM1NqQkKlBq4sxvAZ2W3WZX+GcA4ge4aeuABi28Ym+rznaTCC5
   - version: '8.28'
     integrity:
       archive: sha384-4AGE5lq/vms5Fn5XVti/ypLnn2u9Y+Q4T11HHy+KmEsW2EDehOoo6AoYwe+wLIko

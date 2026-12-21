@@ -6,6 +6,8 @@ updates:
     schedule:
       # Daily opens more pull requests than one maintainer can review.
       interval: 'weekly'
+    cooldown:
+      default-days: 3
     open-pull-requests-limit: 5
     ignore:
       # Majors are taken one per pull request, at a time we choose.
@@ -42,4 +44,9 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+    cooldown:
+      default-days: 3
     open-pull-requests-limit: 2
+    groups:
+      minor-and-patch:
+        update-types: ['minor', 'patch']

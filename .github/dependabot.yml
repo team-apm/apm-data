@@ -9,15 +9,6 @@ updates:
     cooldown:
       default-days: 3
     open-pull-requests-limit: 5
-    ignore:
-      # Majors are taken one per pull request, at a time we choose.
-      - dependency-name: 'eslint'
-        update-types: ['version-update:semver-major']
-      # @eslint/js releases its majors together with eslint, so ignore them too.
-      - dependency-name: '@eslint/*'
-        update-types: ['version-update:semver-major']
-      - dependency-name: 'typescript-eslint'
-        update-types: ['version-update:semver-major']
     groups:
       # A dependency goes into the first group it matches; keeping this first leaves only majors below.
       minor-and-patch:

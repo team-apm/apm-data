@@ -119,3 +119,6 @@ dist
 
 .vscode/
 v[0-9]*/
+
+# Claude Code worktrees
+.claude/worktrees/

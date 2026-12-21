@@ -2,14 +2,12 @@
 
 import pluginJs from '@eslint/js';
 import eslintConfigPrettier from 'eslint-config-prettier';
-import { defineConfig } from 'eslint/config';
+import { defineConfig, globalIgnores } from 'eslint/config';
 import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig(
-  {
-    ignores: ['node_modules/**/*', '.claude/worktrees/'],
-  },
+  globalIgnores(['.claude/worktrees/']),
   pluginJs.configs.recommended,
   {
     languageOptions: {

@@ -57,7 +57,7 @@
     "js-yaml": "^5.6.0",
     "lint-staged": "^17.7.0",
     "node-7z": "^3.0.0",
-    "npm-run-all2": "^8.0.4",
+    "npm-run-all2": "^9.1.0",
     "prettier": "^3.10.2",
     "prettier-plugin-packagejson": "^3.1.0",
     "ssri": "^14.0.0",

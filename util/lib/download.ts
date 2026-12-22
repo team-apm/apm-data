@@ -1,7 +1,7 @@
-import { createWriteStream, ensureDir } from 'fs-extra';
 import { dirname } from 'path';
 import { Readable } from 'stream';
 import { pipeline } from 'stream/promises';
+import { createWriteStream, ensureDir } from 'fs-extra';
 
 export default async function download(url: string, archivePath: string) {
   const res = await fetch(url);

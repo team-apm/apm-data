@@ -1,9 +1,10 @@
 // > yarn check-convert convertJson/dir/ old/packages.json new/packages.json
 
+import { join } from 'path';
 import { Convert, Packages } from 'apm-schema';
 import chalk from 'chalk';
 import { readJson } from 'fs-extra';
-import { join } from 'path';
+
 const { cyan, cyanBright, green, redBright, red } = chalk;
 
 async function check(args: string[]) {

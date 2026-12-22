@@ -1,5 +1,6 @@
 // > yarn run generate-releases <package_id>
 
+import { basename, dirname, extname, resolve } from 'path';
 import { Octokit, RestEndpointMethodTypes } from '@octokit/rest';
 import { Packages } from 'apm-schema';
 import chalk from 'chalk';
@@ -12,10 +13,10 @@ import {
   writeFile,
 } from 'fs-extra';
 import * as yaml from 'js-yaml';
-import { basename, dirname, extname, resolve } from 'path';
 import download from './lib/download';
 import generateHash from './lib/generateHash';
 import unzip from './lib/unzip';
+
 const { whiteBright, green, red, cyanBright } = chalk;
 
 // Options

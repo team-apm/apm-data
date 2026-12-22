@@ -1,5 +1,6 @@
 // > yarn run check-update
 
+import { basename, extname, join, resolve } from 'path';
 import { Octokit } from '@octokit/rest';
 import { Packages } from 'apm-schema';
 import chalk from 'chalk';
@@ -13,11 +14,11 @@ import {
   writeFile,
 } from 'fs-extra';
 import * as yaml from 'js-yaml';
-import { basename, extname, join, resolve } from 'path';
 import download from './lib/download';
 import generateHash from './lib/generateHash';
 import locateArchivePaths from './lib/locateArchivePaths';
 import unzip from './lib/unzip';
+
 const { whiteBright, green, yellow, cyanBright, red } = chalk;
 
 // Options

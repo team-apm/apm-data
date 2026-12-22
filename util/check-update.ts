@@ -29,6 +29,9 @@ const exclude = [
   'mimaraka/curveeditor',
   // From +r18 the AviUtl archive drops logoscan.auf, so stay on +r17
   'rigaya/delogoSIMD',
+  // Every release is a prerelease, so the latest-release API returns 404
+  'oov/CacheText',
+  'oov/ZRamPreview',
 ]; // IDs that won't be checked
 const PACKAGES_DIR_PATH = 'src/packages/'; // Path to packages directory
 
@@ -40,9 +43,11 @@ const archiveNamePattern = readJsonSync(
 async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
   const result: {
     updateAvailable: boolean;
+    failed: boolean;
     message: string[];
   } = {
     updateAvailable: false,
+    failed: false,
     message: [],
   };
 
@@ -97,17 +102,11 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
           .filter((file) => !file.isObsolete && !file.isUninstallOnly)
           .map((file) => join(file.archivePath ?? '', basename(file.filename)))
           .filter((file) => !existsSync(resolve(unzippedPath, file)));
-        if (missingFiles.length > 0) {
-          result.message.push(
-            whiteBright(id) +
-              ' ' +
-              red(
-                'The directURL was not updated because the new archive lacks: ' +
-                  missingFiles.join(', '),
-              ),
+        if (missingFiles.length > 0)
+          throw new Error(
+            'The directURL was not updated because the new archive lacks: ' +
+              missingFiles.join(', '),
           );
-          return result;
-        }
 
         packageItem.directURL = newDownloadUrl;
         result.updateAvailable = true;
@@ -152,15 +151,12 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
         if (temp) {
           archiveData = temp;
         } else {
-          result.message.push(
-            red(
-              'No assets are found.\n  ID: ' +
-                id +
-                '\n  Pattern: ' +
-                archiveNamePattern[id],
-            ),
+          throw new Error(
+            'No assets are found.\n  ID: ' +
+              id +
+              '\n  Pattern: ' +
+              archiveNamePattern[id],
           );
-          return result;
         }
       } else {
         result.message.push(
@@ -238,6 +234,7 @@ async function checkPackageUpdate(packageItem: Packages['packages'][number]) {
         cyanBright(latestTag),
     );
   } catch (e) {
+    result.failed = true;
     if (e instanceof Error) {
       if ('status' in e && e.status === 404) {
         result.message.push(
@@ -267,6 +264,9 @@ async function performUpdate(path: string) {
     const newYaml = yaml.dump(pkgObj);
     await writeFile(packagesJsonPath, newYaml, 'utf-8');
     console.log(green('Updated ' + packagesJsonPath));
+  } else if (updateResult.failed) {
+    process.exitCode = 1;
+    console.log(red('Failed to update ' + pkgObj.id));
   } else {
     console.log(whiteBright('No updates for ' + pkgObj.id));
   }

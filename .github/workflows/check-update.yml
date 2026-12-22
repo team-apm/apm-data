@@ -34,7 +34,10 @@ jobs:
           node-version: 'lts/*'
           cache: yarn
       - run: yarn install --frozen-lockfile
-      - run: yarn run check-update
+      - name: Check for updates
+        id: update
+        continue-on-error: true
+        run: yarn run check-update
       # The pull request opened below is created with GITHUB_TOKEN, and GitHub
       # does not trigger workflows for events raised by that token, so lint.yml
       # never runs on it — #968 has had no checks at all since 2025-10. These
@@ -64,10 +67,11 @@ jobs:
           body: |
             Update some packages data
 
+            Update check: ${{ steps.update.outcome == 'success' && 'passed' || '**FAILED** — some packages were not updated, see "Failed to update" in the workflow run' }}
             Schema validation: ${{ (steps.generate.outcome == 'success' && steps.schema.outcome == 'success') && 'passed' || '**FAILED** — check the workflow run before merging' }}
           labels: enhancement
           assignees: hal-shu-sato
           reviewers: hal-shu-sato
-      - name: Fail if the generated data is invalid
-        if: steps.generate.outcome == 'failure' || steps.schema.outcome == 'failure'
+      - name: Fail if an update failed or the generated data is invalid
+        if: steps.update.outcome == 'failure' || steps.generate.outcome == 'failure' || steps.schema.outcome == 'failure'
         run: exit 1

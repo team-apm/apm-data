@@ -73,7 +73,8 @@
         "filename": "exedit.cam"
       },
       {
-        "filename": "exedit.ini"
+        "filename": "exedit.ini",
+        "isUninstallOnly": true
       },
       {
         "filename": "exedit.obj"

@@ -29,6 +29,9 @@ const exclude = [
   'mimaraka/curveeditor',
   // From +r18 the AviUtl archive drops logoscan.auf, so stay on +r17
   'rigaya/delogoSIMD',
+  // Every release is a prerelease, so the latest-release API returns 404
+  'oov/CacheText',
+  'oov/ZRamPreview',
 ]; // IDs that won't be checked
 const PACKAGES_DIR_PATH = 'src/packages/'; // Path to packages directory
 

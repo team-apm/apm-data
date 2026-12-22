@@ -36,12 +36,15 @@ const RETRY_DELAYS_MS = [3_000, 15_000];
 const USER_AGENT =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
+// 実在しないスクリプト名や検索語でも 200 と同じ本文を返すので、配布の終了を見分けられない
+const UNVERIFIABLE_URL = /^https?:\/\/hazumurhythm\.com\/wev\/amazon\//;
+
 type Target = {
   /** パッケージ ID、または本体・スクリプト一覧を指す擬似 ID */
   owner: string;
   /** downloadURLs の何番目か。pageURL などは undefined */
   index?: number;
-  kind: 'download' | 'page';
+  kind: 'download' | 'direct' | 'page';
   url: string;
   /** isHidden のパッケージ。未インストールの利用者には一覧に出ない */
   hidden?: boolean;
@@ -68,6 +71,7 @@ function collectTargets(): Target[] {
         id?: string;
         pageURL?: string;
         downloadURLs?: string[];
+        directURL?: string;
         isHidden?: boolean;
       };
       const owner = obj.id ?? `${developer.name}/${pkg.name}`;
@@ -76,6 +80,8 @@ function collectTargets(): Target[] {
         if (isProbeable(url))
           targets.push({ owner, index, kind: 'download', url, hidden });
       });
+      if (obj.directURL && isProbeable(obj.directURL))
+        targets.push({ owner, kind: 'direct', url: obj.directURL, hidden });
       if (obj.pageURL && isProbeable(obj.pageURL))
         targets.push({ owner, kind: 'page', url: obj.pageURL, hidden });
     }
@@ -213,6 +219,9 @@ function report(results: Result[]): void {
   // 隠したものは対応済み。件数に入れると毎週同じ行が並び、新しく切れたものが埋もれる
   const hidden = results.filter((r) => !reachable(r) && !r.tls && r.hidden);
   const failed = results.filter((r) => !reachable(r) && !r.tls && !r.hidden);
+  const unverifiable = results.filter(
+    (r) => reachable(r) && UNVERIFIABLE_URL.test(r.url),
+  );
 
   // apm は downloadURLs[0] しか使わず、2 番目以降にフォールバックしない
   // (apm の src/main/services/packageInstall.ts)。先頭が死んでいるものだけが
@@ -221,6 +230,7 @@ function report(results: Result[]): void {
   const unusedMirror = failed.filter(
     (r) => r.kind === 'download' && r.index !== 0,
   );
+  const direct = failed.filter((r) => r.kind === 'direct');
   const pages = failed.filter((r) => r.kind === 'page');
 
   const out: string[] = [];
@@ -228,7 +238,7 @@ function report(results: Result[]): void {
     `検査した URL: ${results.length} 件 / 到達できなかったもの: ${failed.length} 件`,
   );
   out.push('');
-  // 証明書の参考枠だけが残っても到達できている扱いにし、追跡 issue を閉じる
+  // 参考の枠だけが残っても到達できている扱いにし、追跡 issue を閉じる
   if (failed.length === 0) {
     out.push('すべての配布 URL に到達できました。');
     out.push('');
@@ -243,6 +253,12 @@ function report(results: Result[]): void {
       );
     out.push('');
   };
+  // pageURL と downloadURLs[0] が同じ URL のことが多く、そのままだと同じ行が 2 回並ぶ
+  const unique = (rows: Result[]) =>
+    rows.filter(
+      (r, i) =>
+        rows.findIndex((h) => h.owner === r.owner && h.url === r.url) === i,
+    );
 
   if (blocking.length) {
     out.push(`## 導入できない — ${blocking.length} 件`);
@@ -253,6 +269,16 @@ function report(results: Result[]): void {
     );
     out.push('');
     table(blocking);
+  }
+  if (direct.length) {
+    out.push(`## 一括インストールできない — ${direct.length} 件`);
+    out.push('');
+    out.push(
+      'apm の一括インストールは `directURL` からダウンロードします。' +
+        'ここに並んでいるものは一括インストールで失敗します。',
+    );
+    out.push('');
+    table(direct);
   }
   if (unusedMirror.length) {
     out.push(`## 使われていないミラーが死んでいる — ${unusedMirror.length} 件`);
@@ -279,11 +305,18 @@ function report(results: Result[]): void {
     out.push('');
     table(tlsOnly);
   }
-  // pageURL と downloadURLs[0] が同じ URL のことが多く、そのままだと同じ行が 2 回並ぶ
-  const hiddenRows = hidden.filter(
-    (r, i) =>
-      hidden.findIndex((h) => h.owner === r.owner && h.url === r.url) === i,
-  );
+  const unverifiableRows = unique(unverifiable);
+  if (unverifiableRows.length) {
+    out.push(`## 参考: 検査できない — ${unverifiableRows.length} 件`);
+    out.push('');
+    out.push(
+      'スクリプトの配布が終わってもページは 200 を返すので、この検査では配布の終了を検知できません。' +
+        '配布が続いているかは、ブラウザで開いて確かめてください。',
+    );
+    out.push('');
+    table(unverifiableRows);
+  }
+  const hiddenRows = unique(hidden);
   if (hiddenRows.length) {
     out.push(`## 参考: 隠したパッケージ — ${hiddenRows.length} 件`);
     out.push('');

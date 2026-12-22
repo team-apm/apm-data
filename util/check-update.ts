@@ -22,6 +22,7 @@ const { whiteBright, green, yellow, cyanBright, red } = chalk;
 
 // Options
 const exclude = [
+  // The latest-release API skips prereleases and returns v0.1.3 from 2018
   'oov/PSDToolKit',
   // The repository's latest release is UltimatePlugin, not this package
   'hebiiro/python32',

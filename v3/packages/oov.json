@@ -700,7 +700,7 @@
       "downloadURLs": [
         "https://github.com/oov/aviutl_psdtoolkit/releases"
       ],
-      "latestVersion": "v0.2beta56",
+      "latestVersion": "v0.2.0beta72",
       "nicommons": "sm32904901",
       "files": [
         {
@@ -729,6 +729,9 @@
           "filename": "キャッシュテキスト.exa"
         },
         {
+          "filename": "キャッシュテキスト2.exa"
+        },
+        {
           "filename": "かんしくん",
           "isDirectory": true
         },
@@ -749,6 +752,26 @@
           "archivePath": "script"
         },
         {
+          "filename": "script/Extram2.dll",
+          "archivePath": "script"
+        },
+        {
+          "filename": "script/Extram2.exe",
+          "archivePath": "script"
+        },
+        {
+          "filename": "script/Intram2.dll",
+          "archivePath": "script"
+        },
+        {
+          "filename": "script/@Cache2.anm",
+          "archivePath": "script"
+        },
+        {
+          "filename": "script/Cache2.lua",
+          "archivePath": "script"
+        },
+        {
           "filename": "script/PSDToolKit.lua",
           "archivePath": "script"
         },
@@ -759,6 +782,58 @@
         }
       ],
       "releases": [
+        {
+          "version": "v0.2.0beta72",
+          "integrity": {
+            "archive": "sha384-VMUBJK1/bOpAPDuEGf25JuJZx3Pj2wV1+Yj28U0Q/+jqgZoQBfDB9yW2+CLZTvQ2",
+            "file": [
+              {
+                "target": "PSDToolKit.auf",
+                "hash": "sha384-SbkLK6pQrDD+OsHWEKnghH6IRKPPlwJahEvLXF7zw/34iFSOhwPtJo9qZWLHFQqw"
+              },
+              {
+                "target": "AudioMixer.auf",
+                "hash": "sha384-R22j1+jfwqKlU6hK6VWzcuZJq5YcEc2/ZKmpG5m6XoaJTDx89neRcJLZZUVaYQs0"
+              },
+              {
+                "target": "GCMZDrops.auf",
+                "hash": "sha384-WA0IBEy65ZS/Yyp9379kbASD9nR2uPZJoDxnWmdCOs32T6kQIVcWcvhCHBG6nLfu"
+              },
+              {
+                "target": "ZRamPreview.auf",
+                "hash": "sha384-JMuIrlKz0EYfr4DhOBD8IdpeR8LPLlDSnWCJEZ5TmCp1Si/eucxqODgxlgj9gjvD"
+              },
+              {
+                "target": "ZRamPreview.auo",
+                "hash": "sha384-GZ0smPTeiasqYnd9jOFWYJaXh0Ddk4mm2xpboum9M0X/uUUEf3TXhm/Hr9rh+CSl"
+              },
+              {
+                "target": "ZRamPreview.exe",
+                "hash": "sha384-+YG8xNcshj9Ya9xEf9AVcO/ANc8Wk1YilskVkFS5I4//TakLwBmLBwSYfgFmAiDj"
+              },
+              {
+                "target": "キャッシュテキスト.exa",
+                "hash": "sha384-fC1iQK2BDPJ6zszrsGOJxeYww0YiW6JnqTmjn2Mw1mQb0vJBCbJjyTKxx11yYTb9"
+              },
+              {
+                "target": "script/Extram.dll",
+                "hash": "sha384-k6Cc43ADV131Qy+vshk0pu7JSCbCMLt6XgiHzRLdEbwevq05rx7RBO49WG6R+9vU"
+              },
+              {
+                "target": "script/CacheText.anm",
+                "hash": "sha384-6Z4jJlbf9XjV7dGtrZRPv1PzoGJvcH8y+T5BcoFpwct/FpUDJtL6T0VQvrkq3CkU"
+              },
+              {
+                "target": "script/CacheText.lua",
+                "hash": "sha384-Q5seW/alhy+c/WJsWtn0nw2x3b7hr2wL5xSZ8JHgd9U+xphIgUVlDXopq8lVYAnZ"
+              },
+              {
+                "target": "script/PSDToolKit.lua",
+                "hash": "sha384-b8HtzFRUqvsTTQHpvfmcG68UYcsw/72d3FL3oHVdNATKiazsxWQoZyFRYeQEXvpx"
+              }
+            ]
+          }
+        },
         {
           "version": "v0.2.0beta62",
           "integrity": {

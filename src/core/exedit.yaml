@@ -5,6 +5,7 @@ files:
   - filename: exedit.auo
   - filename: exedit.cam
   - filename: exedit.ini
+    isUninstallOnly: true
   - filename: exedit.obj
   - filename: exedit.scn
   - filename: exedit.tra

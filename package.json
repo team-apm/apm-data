@@ -37,6 +37,7 @@
   "devDependencies": {
     "7zip-bin": "^5.2.0",
     "@eslint/js": "^10.0.1",
+    "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
     "@octokit/rest": "^22.0.1",
     "@tsconfig/node22": "^22.0.8",
     "@types/fs-extra": "^11.0.4",

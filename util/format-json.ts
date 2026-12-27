@@ -1,6 +1,6 @@
+import { dirname, join, relative } from 'path';
 import { Core, List, Packages } from 'apm-schema';
 import { existsSync, readJson, writeFile } from 'fs-extra';
-import { dirname, join, relative } from 'path';
 import { format as prettierFormat } from 'prettier';
 import { sortCore, sortPackages } from './sort';
 

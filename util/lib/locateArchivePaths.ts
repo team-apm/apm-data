@@ -1,6 +1,6 @@
+import { basename, dirname, join, relative, sep } from 'path';
 import { Packages } from 'apm-schema';
 import { existsSync, readdirSync } from 'fs-extra';
-import { basename, dirname, join, relative, sep } from 'path';
 
 type File = Packages['packages'][number]['files'][number];
 

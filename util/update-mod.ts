@@ -2,11 +2,12 @@
 // > yarn run mod-packages
 // > yarn run mod-convert
 
+import { basename } from 'path';
 import { List } from 'apm-schema';
 import chalk from 'chalk';
 import { readJson, writeFile } from 'fs-extra';
-import { basename } from 'path';
 import { format } from 'prettier';
+
 const { green, red } = chalk;
 
 // options

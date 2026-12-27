@@ -19,8 +19,8 @@
  *   - v3/scripts.json
  *   - v3/scripts.min.json
  */
-import { Convert, Core, List, Packages, Scripts } from 'apm-schema';
 import { execSync } from 'child_process';
+import { Convert, Core, List, Packages, Scripts } from 'apm-schema';
 import fs from 'fs-extra';
 import * as yaml from 'js-yaml';
 

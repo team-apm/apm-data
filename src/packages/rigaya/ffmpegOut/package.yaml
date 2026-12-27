@@ -6,7 +6,7 @@ developer: rigaya
 pageURL: https://github.com/rigaya/ffmpegOut#readme
 downloadURLs:
   - https://github.com/rigaya/ffmpegOut/releases/latest
-latestVersion: '2.08'
+latestVersion: '2.09'
 files:
   - filename: plugins/ffmpegOut.auo
     archivePath: plugins
@@ -22,6 +22,12 @@ files:
     isDirectory: true
     isInstallOnly: true
 releases:
+  - version: '2.09'
+    integrity:
+      archive: sha384-L0ra/AQhHH+fwfInyp3u1nYAWefA1H0kObC0hgXCvXFfv9olUujCJZUalJ8Z+Lx8
+      file:
+        - target: plugins/ffmpegOut.auo
+          hash: sha384-tLqcMXvZWiZ7RrUcyFQue7f6DCEFhiD8277iCcGDuDCOGVHETf4kxUmzSX/F2lee
   - version: '2.08'
     integrity:
       archive: sha384-s7UpW9FqD8E52vQCy6Rg8gf8MGq3dnd4klKhEtzSEeWnXiy/eAkMPBsT345SqzlX

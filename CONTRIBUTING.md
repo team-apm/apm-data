@@ -8,11 +8,11 @@ AviUtl Package Managerデータへのコントリビュートに興味を持っ�
 
 ## 使用言語
 
-このデータは、JSON形式で提供されています。
+このデータはYAML形式で書き、JSON形式に変換して提供しています。
 
 使用言語:
 
-- JSON
+- YAML
 
 ## Issues
 
@@ -40,23 +40,37 @@ Pull Requestがマージされた時点で、あなたの貢献が[Contributors�
 
 ## 修正の確認
 
-[AviUtl Package Manager](https://github.com/team-apm/apm)の`設定`タブから、データ取得先に`v3`フォルダを指定するか、追加データ取得先に編集したJSONファイルを指定して、追加したパッケージのインストールとアンインストールを試してください。
+1. `yarn install`を実行します。
+2. `yarn run release`を実行して、`src`のYAMLから`v3`のJSONを生成します。YAMLを編集するたびに実行してください。
+3. [AviUtl Package Manager](https://github.com/team-apm/apm)の`設定`タブから、データ取得先に`v3`フォルダを指定するか、追加データ取得先に`v3/packages`フォルダの`<開発者ID>.json`を指定して、追加したパッケージのインストールとアンインストールを試してください。
 
 ## ディレクトリ構造
 
-`v3`下にデータJSONを配置します。
+`src`下のYAMLを編集します。パッケージのデータは`src/packages/<パッケージID>/package.yaml`に書きます。パッケージIDは`<開発者ID>/<ファイル名など>`の形です。
+
+`v3`下に生成されるJSONはGitで管理していないので、直接編集してもPull Requestには入りません。
 
 ```text
+├── src
+│   ├── core
+│   │   ├── aviutl.yaml
+│   │   └── exedit.yaml
+│   ├── packages
+│   │   └── <開発者ID>
+│   │       └── <ファイル名など>
+│   │           └── package.yaml
+│   ├── scripts
+│   │   ├── scripts.yaml
+│   │   └── webpage.yaml
+│   └── convert.yaml
 └── v3
     ├── packages
-    │   ├── xxxx.json
-    │   └── yyyy.json
+    │   └── <開発者ID>.json
     ├── convert.json
     ├── core.json
     ├── list.json
-    ├── package-sets.json
-    ├── packages.json
-    └── scripts.json
+    ├── scripts.json
+    └── SPECIFICATION.md
 ```
 
 ## コミットメッセージ規約

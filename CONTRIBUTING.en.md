@@ -8,11 +8,11 @@ Here is a guide on how to contribute.
 
 ## Language Used
 
-This data has been created using JSON.
+This data is written in YAML and converted to JSON before it is provided.
 
 The languages used are:
 
-- JSON
+- YAML
 
 ## Issues
 
@@ -38,23 +38,37 @@ When the pull request is merged, your contribution will be added to the [Contrib
 
 ## Confirmation of Modifications
 
-Try installing and uninstalling the added package by specifying the `v3` directory as the destination to get the data or the JSON file you edited as the destination to get the additional data from the `設定` tab of [AviUtl Package Manager](https://github.com/team-apm/apm).
+1. Run `yarn install`.
+2. Run `yarn run release` to generate the JSON files in `v3` from the YAML files in `src`. Run it every time you edit the YAML files.
+3. Try installing and uninstalling the added package by specifying the `v3` directory as the destination to get the data or `<developer ID>.json` in the `v3/packages` directory as the destination to get the additional data from the `設定` tab of [AviUtl Package Manager](https://github.com/team-apm/apm).
 
 ## Directory Structure
 
-Place data JSON under `v3`.
+Edit the YAML files under `src`. Write the data of a package in `src/packages/<package ID>/package.yaml`. A package ID has the form `<developer ID>/<file name, etc.>`.
+
+The JSON files generated under `v3` are not managed by Git, so your pull request does not include them even if you edit them directly.
 
 ```text
+├── src
+│   ├── core
+│   │   ├── aviutl.yaml
+│   │   └── exedit.yaml
+│   ├── packages
+│   │   └── <developer ID>
+│   │       └── <file name, etc.>
+│   │           └── package.yaml
+│   ├── scripts
+│   │   ├── scripts.yaml
+│   │   └── webpage.yaml
+│   └── convert.yaml
 └── v3
     ├── packages
-    │   ├── xxxx.json
-    │   └── yyyy.json
+    │   └── <developer ID>.json
     ├── convert.json
     ├── core.json
     ├── list.json
-    ├── package-sets.json
-    ├── packages.json
-    └── scripts.json
+    ├── scripts.json
+    └── SPECIFICATION.md
 ```
 
 ## Commit Message Convention

@@ -63,7 +63,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/NVEnc/releases/latest"
       ],
-      "latestVersion": "9.33",
+      "latestVersion": "9.45",
       "files": [
         {
           "filename": "plugins/NVEnc.auo",
@@ -100,6 +100,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "9.45",
+          "integrity": {
+            "archive": "sha384-25B+VwsS/e5wIPAGvr8sdgzB0Bbw5zzwdmVK1QBbX3NZW6xkef120pOG3IxHEqA4",
+            "file": [
+              {
+                "target": "plugins/NVEnc.auo",
+                "hash": "sha384-ccdVThG6fOnMI1KfIP8xf8YwhvuNKEdQ1DD4jJGr5r7BMu7JhAjxmLzpKYLrM7oM"
+              }
+            ]
+          }
+        },
         {
           "version": "9.33",
           "integrity": {
@@ -724,7 +736,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/QSVEnc/releases/latest"
       ],
-      "latestVersion": "8.28",
+      "latestVersion": "8.41",
       "files": [
         {
           "filename": "plugins/QSVEnc.auo",
@@ -761,6 +773,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "8.41",
+          "integrity": {
+            "archive": "sha384-jasdknwFS2pz+LqgdgtivaKKveCJktIhyVY8CiYEukDbBlm8f4yjv/W/X6riPjsP",
+            "file": [
+              {
+                "target": "plugins/QSVEnc.auo",
+                "hash": "sha384-bNsbyD9qKLtsxCMbklW6udQUuBHqxhv5w23oELhu4JuttnnPtp4B/QSTuYk5gx0y"
+              }
+            ]
+          }
+        },
         {
           "version": "8.28",
           "integrity": {
@@ -1445,7 +1469,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/VCEEnc/releases/latest"
       ],
-      "latestVersion": "9.14",
+      "latestVersion": "9.26",
       "files": [
         {
           "filename": "plugins/VCEEnc.auo",
@@ -1498,6 +1522,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "9.26",
+          "integrity": {
+            "archive": "sha384-LWy34EdaZJkS8YeoyzpKwZ8ulCUyBqg0a8ckKkiKHFTzgRrwmLIxXODuKquyG0eU",
+            "file": [
+              {
+                "target": "plugins/VCEEnc.auo",
+                "hash": "sha384-o2XjeNC7HROS4ocG8noDCIafGYl1rZs+KMtvzBnAgBhBZKGY2PKFXxHjqUsB9Zxj"
+              }
+            ]
+          }
+        },
         {
           "version": "9.14",
           "integrity": {
@@ -2116,7 +2152,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/ffmpegOut/releases/latest"
       ],
-      "latestVersion": "2.08",
+      "latestVersion": "2.09",
       "files": [
         {
           "filename": "plugins/ffmpegOut.auo",
@@ -2143,6 +2179,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "2.09",
+          "integrity": {
+            "archive": "sha384-L0ra/AQhHH+fwfInyp3u1nYAWefA1H0kObC0hgXCvXFfv9olUujCJZUalJ8Z+Lx8",
+            "file": [
+              {
+                "target": "plugins/ffmpegOut.auo",
+                "hash": "sha384-tLqcMXvZWiZ7RrUcyFQue7f6DCEFhiD8277iCcGDuDCOGVHETf4kxUmzSX/F2lee"
+              }
+            ]
+          }
+        },
         {
           "version": "2.08",
           "integrity": {
@@ -2331,7 +2379,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/svtAV1guiEx/releases/latest"
       ],
-      "latestVersion": "2.14",
+      "latestVersion": "2.15",
       "files": [
         {
           "filename": "plugins/svtAV1guiEx.auo",
@@ -2375,6 +2423,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "2.15",
+          "integrity": {
+            "archive": "sha384-Fwyc2vSq7Yks9OxHCl6ZRKCdli7FXv6m3RKG5YNKmgMLj01159arw5MfaOtXE3b0",
+            "file": [
+              {
+                "target": "plugins/svtAV1guiEx.auo",
+                "hash": "sha384-7S4CxdaRDHRhLKpzyxcb3D0oWK+/CATkaIyHx1Nbn6z5WHKG0Y8BDSFISlazQ+4l"
+              }
+            ]
+          }
+        },
         {
           "version": "2.14",
           "integrity": {
@@ -3100,7 +3160,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/x265guiEx/releases/latest"
       ],
-      "latestVersion": "5.11",
+      "latestVersion": "5.13",
       "files": [
         {
           "filename": "plugins/x265guiEx.auo",
@@ -3140,6 +3200,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "5.13",
+          "integrity": {
+            "archive": "sha384-GOl8A5zMN8cX2ib+WvMM5J3TBLRdocjnYp0WftXgJhL7+/6Kih6rNruUlSmagCJu",
+            "file": [
+              {
+                "target": "plugins/x265guiEx.auo",
+                "hash": "sha384-MBe8Bo7XEmxbP/6kldmnYNNCLkkxKmyi5Deo9Kf+kG9O4TbrCn34Paok7We5uPKy"
+              }
+            ]
+          }
+        },
         {
           "version": "5.11",
           "integrity": {

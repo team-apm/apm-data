@@ -2426,7 +2426,7 @@
         "https://github.com/hebiiro/anti.aviutl.ultimate.plugin/releases/latest"
       ],
       "name": "アルティメットプラグイン",
-      "latestVersion": "r117",
+      "latestVersion": "r125",
       "overview": "AviUtlを使いやすくする複合プラグイン",
       "description": "蛇色(へびいろ)制作プラグインを１つに統合したプラグイン",
       "pageURL": "https://github.com/hebiiro/anti.aviutl.ultimate.plugin/wiki/",
@@ -2455,6 +2455,22 @@
         }
       ],
       "releases": [
+        {
+          "version": "r125",
+          "integrity": {
+            "archive": "sha384-1jp3OEtDHCBmyGjkyqSwXX2UJO3hNq1iDYhc8RIo4oHP9FdoGMHvdG4V/vz573dG",
+            "file": [
+              {
+                "target": "plugins/ultimate.auf",
+                "hash": "sha384-XXER0mhjAsyON6WRsHFsymJgVuJXMbtpj5sxYZxamSaURSgZ4sRvglP6gDVEEHGL"
+              },
+              {
+                "target": "plugins/ultimate.aul",
+                "hash": "sha384-P6q8WpLHxq9+DViBqHZlVgxS/IkpQM92/mQ9TpnxZZq7hQodI7X6gXaKbDStvQPy"
+              }
+            ]
+          }
+        },
         {
           "version": "r38",
           "integrity": {

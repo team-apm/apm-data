@@ -6,7 +6,7 @@ developer: rigaya
 pageURL: https://github.com/rigaya/x265guiEx#readme
 downloadURLs:
   - https://github.com/rigaya/x265guiEx/releases/latest
-latestVersion: '5.11'
+latestVersion: '5.13'
 files:
   - filename: plugins/x265guiEx.auo
     archivePath: plugins
@@ -29,6 +29,12 @@ files:
   - filename: exe_files/x265_3.5+35_x86.exe
     isUninstallOnly: true
 releases:
+  - version: '5.13'
+    integrity:
+      archive: sha384-GOl8A5zMN8cX2ib+WvMM5J3TBLRdocjnYp0WftXgJhL7+/6Kih6rNruUlSmagCJu
+      file:
+        - target: plugins/x265guiEx.auo
+          hash: sha384-MBe8Bo7XEmxbP/6kldmnYNNCLkkxKmyi5Deo9Kf+kG9O4TbrCn34Paok7We5uPKy
   - version: '5.11'
     integrity:
       archive: sha384-nZMPlOVVbiq/9jbCOG6/MB7A8fCdRhb4uWWeQ6GXE6FS2k7t/2jJLlfmtE1Yc+qV

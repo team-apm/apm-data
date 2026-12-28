@@ -12,6 +12,7 @@ latestVersion: 9.3.0
 files:
   - filename: plugins/DragFilter.auf
   - filename: plugins/DragFilter.ini
+    isUninstallOnly: true
 releases:
   - version: 9.3.0
     integrity:

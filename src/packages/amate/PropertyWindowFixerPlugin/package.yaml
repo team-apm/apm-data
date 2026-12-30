@@ -13,6 +13,7 @@ files:
     archivePath: PropertyWindowFixerPlugin/
   - filename: plugins/PropertyWindowFixerPluginConfig.ini
     archivePath: PropertyWindowFixerPlugin/
+    isUninstallOnly: true
 releases:
   - version: v2.6
     integrity:

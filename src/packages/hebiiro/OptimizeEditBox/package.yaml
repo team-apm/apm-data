@@ -12,6 +12,7 @@ latestVersion: 8.0.0
 files:
   - filename: plugins/OptimizeEditBox.auf
   - filename: plugins/OptimizeEditBox.ini
+    isUninstallOnly: true
 releases:
   - version: 8.0.0
     integrity:

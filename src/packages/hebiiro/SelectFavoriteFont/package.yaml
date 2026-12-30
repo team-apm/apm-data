@@ -12,6 +12,7 @@ latestVersion: 6.0.2
 files:
   - filename: plugins/SelectFavoriteFont.auf
   - filename: plugins/SelectFavoriteFont.xml
+    isUninstallOnly: true
 releases:
   - version: 6.0.2
     integrity:

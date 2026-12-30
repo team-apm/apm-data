@@ -13,6 +13,7 @@ latestVersion: 3.5.0
 files:
   - filename: plugins/UniteWindow.aul
   - filename: plugins/UniteWindow.xml
+    isUninstallOnly: true
   - filename: plugins/UniteWindow
     isDirectory: true
 releases:

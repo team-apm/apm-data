@@ -235,7 +235,8 @@
         },
         {
           "filename": "plugins/PropertyWindowFixerPluginConfig.ini",
-          "archivePath": "PropertyWindowFixerPlugin/"
+          "archivePath": "PropertyWindowFixerPlugin/",
+          "isUninstallOnly": true
         }
       ],
       "releases": [

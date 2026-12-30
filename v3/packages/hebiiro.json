@@ -890,7 +890,8 @@
           "filename": "plugins/DragFilter.auf"
         },
         {
-          "filename": "plugins/DragFilter.ini"
+          "filename": "plugins/DragFilter.ini",
+          "isUninstallOnly": true
         }
       ],
       "releases": [
@@ -1207,7 +1208,8 @@
           "filename": "plugins/OptimizeEditBox.auf"
         },
         {
-          "filename": "plugins/OptimizeEditBox.ini"
+          "filename": "plugins/OptimizeEditBox.ini",
+          "isUninstallOnly": true
         }
       ],
       "releases": [
@@ -1495,7 +1497,8 @@
           "filename": "plugins/SelectFavoriteFont.auf"
         },
         {
-          "filename": "plugins/SelectFavoriteFont.xml"
+          "filename": "plugins/SelectFavoriteFont.xml",
+          "isUninstallOnly": true
         }
       ],
       "releases": [
@@ -2509,7 +2512,8 @@
           "filename": "plugins/UniteWindow.aul"
         },
         {
-          "filename": "plugins/UniteWindow.xml"
+          "filename": "plugins/UniteWindow.xml",
+          "isUninstallOnly": true
         },
         {
           "filename": "plugins/UniteWindow",

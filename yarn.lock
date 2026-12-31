@@ -322,15 +322,10 @@
     "@babel/types" "^7.26.0"
     semver "^7.5.2"
 
-"@isaacs/nonrecursive-glob-match@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz#b1d69b8938aab4c292f7fde628c47dc1dbd737ef"
-  integrity sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==
-
-"@isaacs/nonrecursive-glob-match@^1.1.8":
-  version "1.1.9"
-  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.9.tgz#6e63c958c88f35333f78206f7c8660e2ea374de3"
-  integrity sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA==
+"@isaacs/nonrecursive-glob-match@^1.1.0", "@isaacs/nonrecursive-glob-match@^1.1.8":
+  version "1.1.15"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.15.tgz#3e7b69a0a80810c81f70c3323bbce4388eed9b1a"
+  integrity sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==
 
 "@jridgewell/gen-mapping@^0.3.12":
   version "0.3.13"
@@ -1286,10 +1281,10 @@ js-yaml@^3.14.0:
     argparse "^1.0.7"
     esprima "^4.0.0"
 
-js-yaml@^5.6.1:
-  version "5.6.1"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.1.tgz#9e6607e8d61fbcb0a4570a57972ec15cdf16d3ae"
-  integrity sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==
+js-yaml@^5.6.2:
+  version "5.6.2"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.2.tgz#eb10649a999799cf8564de745dbf0e15165c8bda"
+  integrity sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==
   dependencies:
     argparse "^3.0.3"
 

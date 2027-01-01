@@ -6,7 +6,7 @@ developer: rigaya
 pageURL: https://github.com/rigaya/VCEEnc#readme
 downloadURLs:
   - https://github.com/rigaya/VCEEnc/releases/latest
-latestVersion: '9.26'
+latestVersion: '9.27'
 files:
   - filename: plugins/VCEEnc.auo
     archivePath: plugins
@@ -38,6 +38,12 @@ files:
     isDirectory: true
     isUninstallOnly: true
 releases:
+  - version: '9.27'
+    integrity:
+      archive: sha384-2wALuGBRl+xAGpymT8WeqfwDFYNuQ7sbLWSeCUUN4qjaEE6EwIAeH5cf/sHy2wfH
+      file:
+        - target: plugins/VCEEnc.auo
+          hash: sha384-pzydeg/66mpZNCvOjEO/NfrLomulKN8dKeFhn4BbYL9X88CRsRpS/H0hBbZ20mIb
   - version: '9.26'
     integrity:
       archive: sha384-LWy34EdaZJkS8YeoyzpKwZ8ulCUyBqg0a8ckKkiKHFTzgRrwmLIxXODuKquyG0eU

@@ -8,6 +8,7 @@ pageURL: https://www.nicovideo.jp/watch/sm16915418
 downloadURLs:
   - https://ux.getuploader.com/yaseiP/download/123
 latestVersion: 2012/02/08
+isHidden: true
 files:
   - filename: script/yaseiNoMokuyaP/@花火.anm
 releases:

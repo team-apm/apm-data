@@ -63,7 +63,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/NVEnc/releases/latest"
       ],
-      "latestVersion": "9.45",
+      "latestVersion": "9.46",
       "files": [
         {
           "filename": "plugins/NVEnc.auo",
@@ -100,6 +100,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "9.46",
+          "integrity": {
+            "archive": "sha384-zoo8vxV6Bp/7fPN/NXMG+bjYEXBgbo0rTkt2g3N3y0sV0S6vCzliazaQatp+SfpD",
+            "file": [
+              {
+                "target": "plugins/NVEnc.auo",
+                "hash": "sha384-4FbUaDbiniEmnlMaGJP1YoNsAy9ewvtlZ9Ul/r+YouPDhpJCLfEcJrbNf9sSg8ii"
+              }
+            ]
+          }
+        },
         {
           "version": "9.45",
           "integrity": {
@@ -736,7 +748,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/QSVEnc/releases/latest"
       ],
-      "latestVersion": "8.41",
+      "latestVersion": "8.42",
       "files": [
         {
           "filename": "plugins/QSVEnc.auo",
@@ -773,6 +785,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "8.42",
+          "integrity": {
+            "archive": "sha384-dQOMTFX1C5nO1bidNBGyB+eil1qVogb6lZJUMLndFrPvtIzUh6lKtaugBPbdpPa9",
+            "file": [
+              {
+                "target": "plugins/QSVEnc.auo",
+                "hash": "sha384-ZR+O6UmY4zyOdARP8AcrpHBfnVAxjKYAOqgL8jisbJs9XCWu8q25wtBPyTEOWnQu"
+              }
+            ]
+          }
+        },
         {
           "version": "8.41",
           "integrity": {
@@ -1469,7 +1493,7 @@
       "downloadURLs": [
         "https://github.com/rigaya/VCEEnc/releases/latest"
       ],
-      "latestVersion": "9.26",
+      "latestVersion": "9.27",
       "files": [
         {
           "filename": "plugins/VCEEnc.auo",
@@ -1522,6 +1546,18 @@
         }
       ],
       "releases": [
+        {
+          "version": "9.27",
+          "integrity": {
+            "archive": "sha384-2wALuGBRl+xAGpymT8WeqfwDFYNuQ7sbLWSeCUUN4qjaEE6EwIAeH5cf/sHy2wfH",
+            "file": [
+              {
+                "target": "plugins/VCEEnc.auo",
+                "hash": "sha384-pzydeg/66mpZNCvOjEO/NfrLomulKN8dKeFhn4BbYL9X88CRsRpS/H0hBbZ20mIb"
+              }
+            ]
+          }
+        },
         {
           "version": "9.26",
           "integrity": {
